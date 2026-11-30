@@ -1,0 +1,16 @@
+name = "colorblind"
+
+[palette]
+background = "#0B1018"
+panel = "#101825"
+border = "#223049"
+focus = "#59A5FF"
+text = "#E2EAF5"
+muted = "#8494AB"
+gold = "#F0C674"
+teal = "#59A5FF"
+up = "#59A5FF"
+down = "#E8873C"
+neutral = "#9AA8BC"
+warning = "#F0C674"
+info = "#B48CFF"

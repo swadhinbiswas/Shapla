@@ -1,0 +1,186 @@
+# Bangladesh market rule regimes — VERIFIED values with dated entries.
+# Last verified: 2026-11-29. Sources are listed below with primary URLs.
+# Never overwrite a historical entry: add a new dated regime instead.
+#
+# IMPORTANT: `max_participation_pct`, `excluded_categories` and `short_allowed`
+# are RESEARCH/CAPACITY POLICIES, not regulator-mandated numbers. Everything
+# else is taken from the sources cited on each regime.
+
+version: 2
+verified: true
+verified_on: "2026-11-29"
+disclaimer: >-
+  Educational research tooling, not investment advice. Verify each rule against
+  the primary notice before publishing a result.
+
+sources:
+  - id: SRC-CIRCUIT-2021
+    title: "BSEC Order BSEC/Surveillance/2020-975/219, 17 June 2021 — tiered circuit limits"
+    url: "https://regalert.today/document/order-on-share-price-movement-limits-for-dhaka-and-chittagong-stock-exchanges-db760ed8-86e4-499d-a7b4-5f4e615ed2c7"
+  - id: SRC-CIRCUIT-2024-04
+    title: "BSEC Order 359, 24 April 2024 — lower circuit reduced to 3% from 25 April"
+    url: "https://regalert.today/document/directive-regarding-lower-limit-circuit-breaker-1f07e4e0-1ae9-4163-8fe3-301d0986ec5f"
+  - id: SRC-CIRCUIT-2024-08
+    title: "Daily Star, 28 August 2024 — BSEC restores 2021 tiered limits"
+    url: "https://www.thedailystar.net/business/news/bsec-resets-stock-circuit-breakers-lower-limit-10-3689196"
+  - id: SRC-CIRCUIT-2026
+    title: "BSEC Order 579, 1 July 2026 — exchanges set market control parameters; existing limits retained"
+    url: "https://www.tbsnews.net/economy/stocks/bsec-restores-bourses-authority-set-circuit-breakers-trading-rules-1477436"
+  - id: SRC-SETTLEMENT
+    title: "DSE Clearing & Settlement / FAQ — A,B,G,N = T+2; Z = T+3; category definitions"
+    url: "https://www.dse.com.bd/about/clearing-settlement"
+  - id: SRC-TAX-0137
+    title: "Income Tax Act 2023 s.137 — 0.03% exchange collection (0.05% from FY2025-26 via Act 89 of 2026 s.85)"
+    url: "https://bdlaws.minlaw.gov.bd/act-1429/section-51967.html"
+  - id: SRC-CNS-RATES
+    title: "DSE Clearing & Settlement schedule — tax 0.05%, commission 0.025%, IPF 0.0001%"
+    url: "http://cns.bangladeshstockmarket.com/cnsweb/App_Data/Files/C&S%20Rates.pdf"
+  - id: SRC-CDBL-FEES
+    title: "CDBL Bye Laws Annexure A — transaction fee Tk 0.00015 (0.015%), minimum Tk 5"
+    url: "https://www.cdbl.bd/pdf/Bye_Laws.pdf"
+  - id: SRC-BROKERAGE
+    title: "Member broker schedules — standard retail brokerage 0.50% both sides (0.25-0.50% negotiable)"
+    url: "https://www.mikasecurities.net/pricing/"
+  - id: SRC-CGT
+    title: "NBR SRO 383-Law/Income-tax-52/2024, 4 Nov 2024 — 15% on listed gains above Tk 50 lakh; Finance Ordinance 2025 s.135"
+    url: "https://www.tbsnews.net/economy/stocks/tax-rate-capital-gains-over-tk50-lakh-now-15-irrespective-time-frame-984036"
+  - id: SRC-SHORT
+    title: "DSE Short-Sale Regulations 2006 exist; retail short selling is not available in practice"
+    url: "https://www.dse.com.bd/regulations"
+
+# BSEC 2021 tiered limits, retained by DSE after the 1 July 2026 order.
+# DSE's published circuit-breaker table confirms the same bands.
+circuit_bands:
+  - {max_price: 200.0, pct: 10.0}
+  - {max_price: 500.0, pct: 8.75}
+  - {max_price: 1000.0, pct: 7.5}
+  - {max_price: 2000.0, pct: 6.25}
+  - {max_price: 5000.0, pct: 5.0}
+  - {max_price: 100000000.0, pct: 3.75}
+
+regimes:
+  - id: bsec-tiered-2021
+    start: "2021-06-17"
+    end: "2024-04-24"
+    commission_buy_pct: 0.50
+    commission_sell_pct: 0.50
+    exchange_fee_pct: 0.025
+    cdbl_fee_pct: 0.015
+    ipf_pct: 0.0001
+    ait_buy_pct: 0.03
+    ait_sell_pct: 0.03
+    cgt_rate_pct: 30.0
+    cgt_exemption_bdt: 0.0
+    circuit_lower_override_pct: null
+    settlement_days: 2
+    settlement_days_z: 3
+    max_participation_pct: 15.0
+    short_allowed: false
+    excluded_categories: ["Z"]
+    sources: ["SRC-CIRCUIT-2021", "SRC-SETTLEMENT", "SRC-TAX-0137", "SRC-CNS-RATES", "SRC-CDBL-FEES", "SRC-BROKERAGE", "SRC-CGT", "SRC-SHORT"]
+    source_note: "Tiered circuit from BSEC 2021 order; 3% exchange tax under s.137 before FY2025-26."
+
+  - id: lower-circuit-3pct-2024
+    start: "2024-04-25"
+    end: "2024-08-28"
+    commission_buy_pct: 0.50
+    commission_sell_pct: 0.50
+    exchange_fee_pct: 0.025
+    cdbl_fee_pct: 0.015
+    ipf_pct: 0.0001
+    ait_buy_pct: 0.03
+    ait_sell_pct: 0.03
+    cgt_rate_pct: 30.0
+    cgt_exemption_bdt: 0.0
+    circuit_lower_override_pct: 3.0
+    settlement_days: 2
+    settlement_days_z: 3
+    max_participation_pct: 15.0
+    short_allowed: false
+    excluded_categories: ["Z"]
+    sources: ["SRC-CIRCUIT-2024-04", "SRC-SETTLEMENT", "SRC-TAX-0137", "SRC-CNS-RATES", "SRC-CDBL-FEES", "SRC-BROKERAGE", "SRC-CGT", "SRC-SHORT"]
+    source_note: "BSEC order 359: downward limit 3% for all non-floor securities; upper tiers unchanged."
+
+  - id: tiered-restored-2024
+    start: "2024-08-29"
+    end: "2024-11-03"
+    commission_buy_pct: 0.50
+    commission_sell_pct: 0.50
+    exchange_fee_pct: 0.025
+    cdbl_fee_pct: 0.015
+    ipf_pct: 0.0001
+    ait_buy_pct: 0.03
+    ait_sell_pct: 0.03
+    cgt_rate_pct: 30.0
+    cgt_exemption_bdt: 0.0
+    circuit_lower_override_pct: null
+    settlement_days: 2
+    settlement_days_z: 3
+    max_participation_pct: 15.0
+    short_allowed: false
+    excluded_categories: ["Z"]
+    sources: ["SRC-CIRCUIT-2024-08", "SRC-SETTLEMENT", "SRC-TAX-0137", "SRC-CNS-RATES", "SRC-CDBL-FEES", "SRC-BROKERAGE", "SRC-CGT", "SRC-SHORT"]
+    source_note: "BSEC reinstated the 2021 tiered limits from 29 August 2024."
+
+  - id: cgt-15pct-2024
+    start: "2024-11-04"
+    end: "2025-06-30"
+    commission_buy_pct: 0.50
+    commission_sell_pct: 0.50
+    exchange_fee_pct: 0.025
+    cdbl_fee_pct: 0.015
+    ipf_pct: 0.0001
+    ait_buy_pct: 0.03
+    ait_sell_pct: 0.03
+    cgt_rate_pct: 15.0
+    cgt_exemption_bdt: 5000000.0
+    circuit_lower_override_pct: null
+    settlement_days: 2
+    settlement_days_z: 3
+    max_participation_pct: 15.0
+    short_allowed: false
+    excluded_categories: ["Z"]
+    sources: ["SRC-CIRCUIT-2024-08", "SRC-SETTLEMENT", "SRC-TAX-0137", "SRC-CNS-RATES", "SRC-CDBL-FEES", "SRC-BROKERAGE", "SRC-CGT", "SRC-SHORT"]
+    source_note: "SRO 383: 15% capital gains tax above Tk 50 lakh, irrespective of holding period."
+
+  - id: ait-005-fy2025
+    start: "2025-07-01"
+    end: "2026-06-30"
+    commission_buy_pct: 0.50
+    commission_sell_pct: 0.50
+    exchange_fee_pct: 0.025
+    cdbl_fee_pct: 0.015
+    ipf_pct: 0.0001
+    ait_buy_pct: 0.05
+    ait_sell_pct: 0.05
+    cgt_rate_pct: 15.0
+    cgt_exemption_bdt: 5000000.0
+    circuit_lower_override_pct: null
+    settlement_days: 2
+    settlement_days_z: 3
+    max_participation_pct: 15.0
+    short_allowed: false
+    excluded_categories: ["Z"]
+    sources: ["SRC-CIRCUIT-2024-08", "SRC-SETTLEMENT", "SRC-TAX-0137", "SRC-CNS-RATES", "SRC-CDBL-FEES", "SRC-BROKERAGE", "SRC-CGT", "SRC-SHORT"]
+    source_note: "Finance Act 2026 s.85 substituted 0.05% exchange tax for FY2025-26."
+
+  - id: exchange-set-parameters-2026
+    start: "2026-07-01"
+    end: null
+    commission_buy_pct: 0.50
+    commission_sell_pct: 0.50
+    exchange_fee_pct: 0.025
+    cdbl_fee_pct: 0.015
+    ipf_pct: 0.0001
+    ait_buy_pct: 0.05
+    ait_sell_pct: 0.05
+    cgt_rate_pct: 15.0
+    cgt_exemption_bdt: 5000000.0
+    circuit_lower_override_pct: null
+    settlement_days: 2
+    settlement_days_z: 3
+    max_participation_pct: 15.0
+    short_allowed: false
+    excluded_categories: ["Z"]
+    sources: ["SRC-CIRCUIT-2026", "SRC-SETTLEMENT", "SRC-TAX-0137", "SRC-CNS-RATES", "SRC-CDBL-FEES", "SRC-BROKERAGE", "SRC-CGT", "SRC-SHORT"]
+    source_note: "BSEC order 579: DSE/CSE set parameters; DSE confirmed existing tiered limits stay in force."

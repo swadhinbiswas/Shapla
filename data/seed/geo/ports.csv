@@ -1,0 +1,16 @@
+name,type,division,district,lat,lon,source_url
+Chattogram Port,seaport,Chattogram,Chattogram,22.31,91.80,https://cpa.gov.bd
+Mongla Port,seaport,Khulna,Bagerhat,22.49,89.60,https://mpa.gov.bd
+Payra Port,seaport,Barishal,Patuakhali,21.98,90.12,https://ppa.gov.bd
+Matarbari Port,seaport,Chattogram,Cox's Bazar,21.70,91.98,https://cpa.gov.bd
+Benapole Land Port,land_port,Khulna,Jessore,23.05,88.92,https://www.blpa.gov.bd
+Akhaura Land Port,land_port,Chattogram,Brahmanbaria,23.87,91.18,https://www.blpa.gov.bd
+Burimari Land Port,land_port,Rangpur,Lalmonirhat,26.46,89.02,https://www.blpa.gov.bd
+Sonamasjid Land Port,land_port,Rajshahi,Chapainawabganj,24.65,88.28,https://www.blpa.gov.bd
+Bhomra Land Port,land_port,Khulna,Satkhira,22.80,88.99,https://www.blpa.gov.bd
+Tamabil Land Port,land_port,Sylhet,Sylhet,25.17,92.02,https://www.blpa.gov.bd
+Bibirhat Land Port,land_port,Chattogram,Comilla,23.46,91.18,https://www.blpa.gov.bd
+Nakugaon Land Port,land_port,Mymensingh,Sherpur,25.03,90.02,https://www.blpa.gov.bd
+Darsana Land Port,land_port,Khulna,Chuadanga,23.53,88.79,https://www.blpa.gov.bd
+Hili Land Port,land_port,Rangpur,Dinajpur,25.28,89.01,https://www.blpa.gov.bd
+Teknaf Land Port,land_port,Chattogram,Cox's Bazar,20.86,92.30,https://www.blpa.gov.bd

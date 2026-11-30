@@ -1,0 +1,20 @@
+name,type,division,district,lat,lon,source_url
+Adamjee EPZ,EPZ,Dhaka,Narayanganj,23.69,90.51,https://www.bepza.gov.bd
+Ishwardi EPZ,EPZ,Rajshahi,Pabna,24.13,89.05,https://www.bepza.gov.bd
+Karnaphuli EPZ,EPZ,Chattogram,Chattogram,22.28,91.82,https://www.bepza.gov.bd
+Mongla EPZ,EPZ,Khulna,Bagerhat,22.48,89.60,https://www.bepza.gov.bd
+Uttara EPZ,EPZ,Rangpur,Nilphamari,25.93,88.85,https://www.bepza.gov.bd
+Chittagong EPZ,EPZ,Chattogram,Chattogram,22.30,91.79,https://www.bepza.gov.bd
+Dhaka EPZ,EPZ,Dhaka,Dhaka,23.87,90.38,https://www.bepza.gov.bd
+Comilla EPZ,EPZ,Chattogram,Comilla,23.46,91.18,https://www.bepza.gov.bd
+Mirsarai Economic Zone,SEZ,Chattogram,Chattogram,22.77,91.57,https://www.beza.gov.bd
+Sabrang Tourism Park,SEZ,Chattogram,Cox's Bazar,21.43,92.01,https://www.beza.gov.bd
+Sonadia Eco-Tourism Park,SEZ,Chattogram,Cox's Bazar,21.50,91.95,https://www.beza.gov.bd
+Anwara Economic Zone,SEZ,Chattogram,Chattogram,22.24,91.95,https://www.beza.gov.bd
+Kishoreganj Economic Zone,SEZ,Mymensingh,Kishoreganj,24.44,90.78,https://www.beza.gov.bd
+Sylhet Economic Zone,SEZ,Sylhet,Sylhet,24.90,91.87,https://www.beza.gov.bd
+Mongla Economic Zone,SEZ,Khulna,Bagerhat,22.48,89.60,https://www.beza.gov.bd
+Narayanganj Economic Zone,SEZ,Dhaka,Narayanganj,23.62,90.50,https://www.beza.gov.bd
+Gazipur Hi-Tech Park,SEZ,Dhaka,Gazipur,24.00,90.43,https://www.beza.gov.bd
+Mymensingh Economic Zone,SEZ,Mymensingh,Mymensingh,24.75,90.42,https://www.beza.gov.bd
+Dinajpur Economic Zone,SEZ,Rangpur,Dinajpur,25.63,88.65,https://www.beza.gov.bd

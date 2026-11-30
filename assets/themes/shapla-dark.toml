@@ -1,0 +1,16 @@
+name = "shapla-dark"
+
+[palette]
+background = "#0B1210"
+panel = "#101A17"
+border = "#1F2E29"
+focus = "#2FBF8F"
+text = "#D7E3DE"
+muted = "#7E918A"
+gold = "#E5B94B"
+teal = "#2FBF8F"
+up = "#3DDC84"
+down = "#FF5C6C"
+neutral = "#8A9A94"
+warning = "#F2A93B"
+info = "#5BA8FF"

@@ -1,0 +1,42 @@
+[package]
+name = "shapla-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["open", "dse-live", "bb-live", "rss", "worldbank", "hazards", "remittance"]
+open = ["shapla-data/open"]
+live = ["shapla-data/live"]
+# Opt-in; DSE robots.txt currently disallows /api. See docs/DATA_SOURCES.md.
+dse-live = ["shapla-data/dse-live"]
+bb-live = ["shapla-data/bb-live"]
+ai = ["shapla-data/ai"]
+rss = ["shapla-data/rss"]
+worldbank = ["shapla-data/worldbank"]
+licensed = ["shapla-data/licensed"]
+hazards = ["shapla-data/hazards"]
+remittance = ["shapla-data/remittance"]
+
+[dev-dependencies]
+insta = "1"
+
+[dependencies]
+shapla-core.workspace = true
+shapla-data.workspace = true
+shapla-geo.workspace = true
+shapla-ui.workspace = true
+ratatui = "0.29"
+crossterm = "0.28"
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+toml = "0.8"
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+anyhow = "1"
+color-eyre = "0.6"
+tracing.workspace = true
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+dirs = "5"

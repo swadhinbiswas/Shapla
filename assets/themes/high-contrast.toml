@@ -1,0 +1,16 @@
+name = "high-contrast"
+
+[palette]
+background = "#000000"
+panel = "#0A0A0A"
+border = "#666666"
+focus = "#00FFCC"
+text = "#FFFFFF"
+muted = "#CCCCCC"
+gold = "#FFE066"
+teal = "#00FFCC"
+up = "#66FF66"
+down = "#FF6666"
+neutral = "#DDDDDD"
+warning = "#FFAA00"
+info = "#66AAFF"

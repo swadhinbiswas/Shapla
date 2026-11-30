@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/shapla-core",
+    "crates/shapla-data",
+    "crates/shapla-geo",
+    "crates/shapla-ui",
+    "crates/shapla-app",
+    "crates/shapla-quant",
+    "crates/shapla-etl",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+shapla-core = { path = "crates/shapla-core" }
+shapla-data = { path = "crates/shapla-data" }
+shapla-geo = { path = "crates/shapla-geo" }
+shapla-ui = { path = "crates/shapla-ui" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+chrono-tz = "0.10"
+tracing = "0.1"

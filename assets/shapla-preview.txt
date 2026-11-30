@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 00:05 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of: feed timestamp unavaila
+  INDICES    ERP: requires yield feed
+
+┏ Macro pulse · GDP growth  World Bank ━━━━━━━━━━━━━━┓╭ Topic heatmap  from headlines ────────────────────╮╭ Signal board  from headlines ─────────────────────╮
+┃ 5.78%  ▲ 36.75%                                   ●┃│                                                   ││▲ +0.76 13th National SME Product Fair records…    │
+┃                                                 ⢠⠊⢸┃│                                                   ││▲ +0.76 How stay order relief may weaken banks…    │
+┃                                                ⡰⠁ ⢸┃│                                                   ││▲ +0.76 RMG workers get 36-43% wage hike acros…    │
+┃                                              ⢀⠎   ⢸┃│                                                   ││▼ -0.76 Electricity crisis may worsen              │
+┃                                             ⡠⠃    ⢸┃│                                     TRADE         ││▼ -0.76 EC’s dialogue hits a snag as BNP skips…    │
+┃                                           ⢀⠜      ⢸┃│                                     +0.0%         ││▲ +0.46 Soybean oil price hike held back after…    │
+┃⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡠⠃⡀ ⡀ ⡀ ⡀⢸┃│                                                   ││▲ +0.46 New FDI scheme offers $12,500 for ever…    │
+┃                                        ⢀⠔⠁        ⢸┃│                                                   ││▼ -0.46 29 restaurants found evading VAT on on…    │
+┃                                       ⢠⠊          ⢸┃│                                                   ││▼ -0.46 Boeings, more cotton imports, nothing …    │
+┃                                      ⡔⠁           ⢸┃│                                                   ││▲ +0.46 BB turns to dollar swaps with commerci…    │
+┃                                    ⢀⠎             ⢸┃│                                                   ││▼ -0.46 CU sexual assault: Fingers pointed at …    │
+┃                                   ⡰⠁              ⢸┃│                                                   ││▼ -0.46 Yet-to-start mega projects: Consider p…    │
+┃                                 ⢀⠜                ⢸┃│     BANK          CPI                             ││─ +0.00 Govt plans four types of bonds to redu…    │
+┃⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⡤⠃⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄ ⠄⢸┃│    +1.2%         +0.5%                            ││─ +0.00 Primitek enters plastic household good…    │
+┃                              ⢀⠜                   ⢸┃│                                                   ││─ +0.00 EV market shifts into high gear as BYD…    │
+┃                             ⡠⠊                    ⢸┃│                                                   ││─ +0.00 Soybean oil shortage persists despite …    │
+┃                            ⡔⠁                     ⢸┃│                                                   ││─ +0.00 Gold prices up for 2nd straight day, 2…    │
+┃                          ⢠⠊                       ⢸┃│                                BOND               ││─ +0.00 Global brands shift hundreds of millio…    │
+┃                       ⢀⡠⠒⡇                        ⢸┃│                               +0.0%       POWER   ││─ +0.00 The widening governance gap                │
+┃                    ⢀⡠⠒⠁  ⡇                        ⢸┃│                                           -3.0%   ││─ +0.00 Cenbank selects 640 young entrepreneur…    │
+┃⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂⢀⠦⠊⠃ ⠂ ⠂ ⡇ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂ ⠂⢸┃│                                                   ││─ +0.00 Labour minister expects all garment fa…    │
+┃              ⢀⠤⠊⠁        ⡇                        ⢸┃│                                                   ││─ +0.00 'There is scope for discussion': Humai…    │
+┃           ⢀⠤⠊⠁           ⡇                        ⢸┃│                                                   ││─ +0.00 From surplus to deficit                    │
+┃        ⢀⠤⠊⠁              ⡇                        ⢸┃│                                                   ││─ +0.00 Bangladesh lost $2.26b to tax abuse by…    │
+┃     ⣀⠔⠊⠁                 ⡇                        ⢸┃│                                                   ││─ +0.00 CU admin identifies 2 molesters            │
+┃ 5.78%  ▲ 36.75%   H 5.78  L 3.49                  ⢸┃│                                                   ││─ +0.00 Rohingya genocide case to proceed          │
+┃⡔⠊                        ⡇                        ⢸┃│                                                   ││─ +0.00 Need 1 week to assess situation            │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰───────────────────────────────────────────────────╯╰───────────────────────────────────────────────────╯
+╭ Macro pulse  World Bank ─────────────────────╮╭ News & filings  live ────────────────────────────────────────╮╭ Latest tape  from headlines ─────────────────╮
+│GDP growth        5.78 ▁▃█                    ││21:05 ▲ 13th National SME Product Fair records Tk14.19cr …    ││21:05       TBS Econo…13th National SME P…    │
+│                                              ││17:40 · Govt plans four types of bonds to reduce reliance…    ││17:40       TBS Econo…Govt plans four typ…    │
+│                                              ││12:00 ▲ How stay order relief may weaken banks' loan reco…    ││12:00       TBS Econo…How stay order reli…    │
+│                                              ││07:15 · Primitek enters plastic household goods market, t…    ││07:15       TBS Econo…Primitek enters pla…    │
+│                                              ││00:10 · EV market shifts into high gear as BYD sales cros…    ││00:10       TBS Econo…EV market shifts in…    │
+│                                              ││22:00 · Soybean oil shortage persists despite price hike,…    ││22:00       TBS Econo…Soybean oil shortag…    │
+│                                              ││21:55 ▲ Soybean oil price hike held back after talks with…    ││21:55       TBS Econo…Soybean oil price h…    │
+│                                              ││19:10 · Gold prices up for 2nd straight day, 22-carat hit…    ││19:10       TBS Econo…Gold prices up for …    │
+│                                              ││                                                              ││16:25       TBS Econo…Global brands shift…    │
+│                                              ││                                                              ││                                              │
+╰──────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────╯╰──────────────────────────────────────────────╯
+ Command Center │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme

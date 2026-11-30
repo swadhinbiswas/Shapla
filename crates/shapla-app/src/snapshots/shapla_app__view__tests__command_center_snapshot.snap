@@ -1,0 +1,48 @@
+---
+source: crates/shapla-app/src/view.rs
+expression: stable
+---
+  INDICES    ERP: requires yield feed                                                                                                                           
+                                                                                                                                                                
+┏ Macro pulse · GDP growth  World Bank ━━━━━━━━━━━━━━┓╭ Topic heatmap  from headlines ────────────────────╮╭ Signal board  from headlines ─────────────────────╮
+┃ No index or macro feed available                   ┃│No sector or headline data                         ││No mover feed available                            │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┃                                                    ┃│                                                   ││                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰───────────────────────────────────────────────────╯╰───────────────────────────────────────────────────╯
+╭ Macro pulse  World Bank ─────────────────────╮╭ News & filings  live ────────────────────────────────────────╮╭ Latest tape  from headlines ─────────────────╮
+│No rate or macro feed available               ││                                                              ││No event or headline feed available           │
+│                                              ││                                                              ││                                              │
+│                                              ││                                                              ││                                              │
+│                                              ││                                                              ││                                              │
+│                                              ││                                                              ││                                              │
+│                                              ││                                                              ││                                              │
+│                                              ││                                                              ││                                              │
+│                                              ││                                                              ││                                              │
+│                                              ││                                                              ││                                              │
+│                                              ││                                                              ││                                              │
+╰──────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────╯╰──────────────────────────────────────────────╯
+ Command Center │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme

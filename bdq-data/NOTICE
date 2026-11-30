@@ -1,0 +1,13 @@
+bdq-data NOTICES
+
+This directory contains values obtained from the Dhaka Stock Exchange public
+endpoints and from the public macro providers listed in manifest.json.
+
+The files are provided for research and reproducibility. They are not a
+licensed market-data product. Redistribution rights, delayed-data terms and
+commercial use must be verified with Dhaka Stock Exchange and the other source
+providers before publication or reuse. See docs/REGIME_SOURCES.md for rule
+sources and docs/RELATED_WORK.md for third-party data licensing policy.
+
+No corporate-action adjustment, survivorship-bias control or per-stock history
+is present in v1; those require a licensed feed.

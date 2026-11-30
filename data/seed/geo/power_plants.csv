@@ -1,0 +1,16 @@
+name,fuel,capacity_mw,division,district,lat,lon,source_url
+Rooppur Nuclear Power Plant,nuclear,2400,Rajshahi,Pabna,24.07,89.05,https://www.bpdb.gov.bd
+Rampal Coal Power Plant,coal,1320,Khulna,Bagerhat,22.59,89.56,https://www.bpdb.gov.bd
+Payra Thermal Power Plant,coal,1320,Barishal,Patuakhali,22.06,90.11,https://www.bpdb.gov.bd
+Barapukuria Coal Mine Power Plant,coal,525,Rangpur,Dinajpur,25.54,88.96,https://www.bpdb.gov.bd
+Ashuganj Power Station,gas,1560,Chattogram,Brahmanbaria,24.03,91.19,https://www.bpdb.gov.bd
+Ghorashal Power Station,gas,950,Dhaka,Narsingdi,23.99,90.65,https://www.bpdb.gov.bd
+Bibiyana Power Plant,gas,400,Sylhet,Habiganj,24.48,91.45,https://www.bpdb.gov.bd
+Meghnaghat Power Plant,gas,450,Dhaka,Narayanganj,23.62,90.50,https://www.bpdb.gov.bd
+Haripur Power Plant,gas,412,Dhaka,Narayanganj,23.69,90.51,https://www.bpdb.gov.bd
+Siddhirganj Power Plant,gas,335,Dhaka,Narayanganj,23.69,90.49,https://www.bpdb.gov.bd
+Bheramara Combined Cycle,gas,410,Khulna,Kushtia,24.02,88.99,https://www.bpdb.gov.bd
+Sylhet Power Plant,gas,150,Sylhet,Sylhet,24.90,91.87,https://www.bpdb.gov.bd
+Khulna Power Plant,oil,225,Khulna,Khulna,22.82,89.55,https://www.bpdb.gov.bd
+Mymensingh Power Plant,oil,100,Mymensingh,Mymensingh,24.75,90.42,https://www.bpdb.gov.bd
+Siddhirganj Peaking Power,peaking,100,Dhaka,Narayanganj,23.69,90.49,https://www.bpdb.gov.bd

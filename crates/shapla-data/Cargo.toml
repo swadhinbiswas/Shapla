@@ -1,0 +1,36 @@
+[package]
+name = "shapla-data"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["open", "dse-live", "bb-live", "hazards", "remittance"]
+# Default real-data provider: open RSS + World Bank APIs, no permissions needed.
+open = ["dep:reqwest", "rss", "worldbank"]
+live = ["dep:reqwest"]
+# Opt-in only: DSE's robots.txt currently disallows /api.
+# Enable only after obtaining explicit permission from the exchange.
+dse-live = ["dep:reqwest"]
+# Opt-in: BB's robots.txt could not be retrieved, so terms remain unclear.
+bb-live = ["dep:reqwest"]
+# Opt-in AI summaries; requires an API key in the environment.
+ai = ["dep:reqwest"]
+# Opt-in RSS headlines-only news provider.
+rss = ["dep:reqwest"]
+# Opt-in licensed feed adapter (fundamentals, depth, corporate actions).
+licensed = ["dep:reqwest"]
+# Public-domain hazards and opt-in weather from the bdterm catalog.
+hazards = ["dep:reqwest"]
+# Bangladesh Bank wage-earner remittance tables (POST endpoint).
+remittance = ["dep:reqwest"]
+worldbank = ["dep:reqwest"]
+
+[dependencies]
+shapla-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+anyhow = "1"
+rusqlite = "0.32"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"], optional = true }

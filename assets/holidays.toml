@@ -1,0 +1,22 @@
+# Illustrative Bangladesh market holidays. Verify against the exchange
+# calendar at deploy time; dates here are not authoritative.
+recurring = [
+  "02-21", # Shaheed Minar Day
+  "03-26", # Independence Day
+  "04-14", # Pohela Boishakh
+  "05-01", # Labour Day
+  "08-15", # Independence Day holiday
+  "11-07", # National Revolution Day
+  "12-16", # Victory Day
+  "12-25", # Christmas
+]
+
+dates = [
+  "2026-01-01",
+  "2026-06-05", # Eid-ul-Adha (approximate; moves each year)
+  "2026-09-06", # Eid-ul-Fitr (approximate; moves each year)
+  "2026-11-20", # illustrative closure
+]
+
+[notes]
+source = "illustrative; replace with verified exchange calendar"

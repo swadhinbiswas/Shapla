@@ -1,0 +1,16 @@
+name = "paper-light"
+
+[palette]
+background = "#F4F1E8"
+panel = "#FFFDF5"
+border = "#C9C2AE"
+focus = "#0E7C5A"
+text = "#1B2420"
+muted = "#5E6B64"
+gold = "#9A6B00"
+teal = "#0E7C5A"
+up = "#0E7C5A"
+down = "#C0323D"
+neutral = "#6C7570"
+warning = "#A85B00"
+info = "#1E5FA8"

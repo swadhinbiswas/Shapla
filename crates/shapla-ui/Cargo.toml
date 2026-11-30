@@ -1,0 +1,13 @@
+[package]
+name = "shapla-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+shapla-core.workspace = true
+shapla-geo.workspace = true
+ratatui = "0.29"
+crossterm = "0.28"
+toml = "0.8"
+serde.workspace = true

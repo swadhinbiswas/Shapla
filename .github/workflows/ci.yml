@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install native dependencies
+        run: sudo apt-get update && sudo apt-get install -y pkg-config libsqlite3-dev libssl-dev
+      - name: Install Rust components
+        run: rustup component add rustfmt clippy
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Clippy (all features, all targets)
+        run: cargo clippy --workspace --all-targets --all-features -- -D warnings
+      - name: Tests (default features)
+        run: cargo test --workspace
+      - name: Tests (all features)
+        run: cargo test --workspace --all-features
+      - name: Release build (all features)
+        run: cargo build --release --workspace --all-features
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Python end-to-end tests
+        run: |
+          cargo build --release -p shapla-quant
+          python3 -m unittest discover -s bdquant/tests -v
+      - name: FastAPI service tests
+        run: |
+          pip install -q -r services/api/requirements.txt
+          python3 -m pytest services/api/tests -q
+      - name: Verify dataset checksums
+        run: python3 bdq-data/verify.py
+      - name: ETL bronze-silver-gold smoke test
+        run: |
+          cargo build --release -p shapla-etl
+          ./target/release/shapla-etl --data-dir /tmp/shapla-etl-ci --stage all
+          test -f /tmp/shapla-etl-ci/etl/bronze/*/manifest.json
+          test -f /tmp/shapla-etl-ci/etl/silver/*/quality_issues.csv
+          test -f /tmp/shapla-etl-ci/etl/silver/*/rates.csv
+          test -f /tmp/shapla-etl-ci/etl/silver/*/macro.csv
+          test -f /tmp/shapla-etl-ci/etl/silver/*/news.csv
+          test -f /tmp/shapla-etl-ci/etl/gold/*/factors.csv
+          test -f /tmp/shapla-etl-ci/shapla.sqlite
+      - name: Static dashboard smoke test
+        run: |
+          ./target/release/shapla-app --data-dir /tmp/shapla-site-ci --once site
+          test -f /tmp/shapla-site-ci/site/index.html
+          grep -q "Shapla" /tmp/shapla-site-ci/site/index.html
+          grep -q "<svg" /tmp/shapla-site-ci/site/index.html
+      - name: Unattended pipeline smoke test
+        run: |
+          cargo build --release -p shapla-app
+          ./target/release/shapla-app --data-dir /tmp/shapla-ci --once all
+          test -f /tmp/shapla-ci/dataset/v1/manifest.json
+          test -f /tmp/shapla-ci/paper/ledger.jsonl
+          ls /tmp/shapla-ci/reports/*.md
+      - name: Preview example renders a full screen
+        run: |
+          cargo run -q -p shapla-app --example snapshot > /tmp/shapla-preview.txt
+          test "$(wc -l < /tmp/shapla-preview.txt)" -eq 45
+          grep -q "SHAPLA" /tmp/shapla-preview.txt
+          grep -q "DSEX" /tmp/shapla-preview.txt

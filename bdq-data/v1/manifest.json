@@ -1,0 +1,32 @@
+{
+  "version": "v1",
+  "generated_at": "2026-11-30T06:14:30.089062398+00:00",
+  "as_of": "Nov 30, 2026 at 12:12 PM",
+  "schema": 2,
+  "sources": [
+    "dse.com.bd/api/live/index-history?range=1Y",
+    "dse.com.bd/api/live/snapshot",
+    "worldbank.org API / Bangladesh Bank / USGS / Open-Meteo"
+  ],
+  "files": [
+    {
+      "name": "index_prices.csv",
+      "rows": 717,
+      "bytes": 21292,
+      "sha256": "376c73e5020b6fc8a8b3490cab62cddf71b465b19c37a0a8cf788e387c6502f4"
+    },
+    {
+      "name": "snapshot_prices.csv",
+      "rows": 383,
+      "bytes": 50872,
+      "sha256": "5d50b32cc0f1ec81185a9cc883e71a74ed42a3a24066bb6d8dd8ee0ab4fd02e6"
+    },
+    {
+      "name": "macro.csv",
+      "rows": 156,
+      "bytes": 12400,
+      "sha256": "3cd97e626c6a25849c0a25541e8f5459fc7e5264110a29143c0feec17eb61f1e"
+    }
+  ],
+  "note": "Research only. Historical index range is one year; per-stock history and corporate actions require a licensed feed."
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shapla — Bangladesh market dashboard</title>
+<style>
+:root { color-scheme: dark; }
+body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; margin: 2rem auto; max-width: 1100px; padding: 0 1rem; background: #0b1020; color: #e6eaf2; }
+h1 { font-size: 1.6rem; margin: 0; }
+h2 { margin-top: 2rem; border-bottom: 1px solid #2a324a; padding-bottom: .3rem; }
+.badge { display: inline-block; padding: .2rem .6rem; border-radius: .4rem; font-size: .8rem; font-weight: 700; background: #1f7a5a; color: #fff; margin-left: .5rem; }
+table { width: 100%; border-collapse: collapse; margin: .5rem 0; font-size: .9rem; }
+th, td { padding: .35rem .6rem; text-align: left; border-bottom: 1px solid #1e2740; }
+th { color: #9fb3d9; font-weight: 600; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .6rem; margin: .8rem 0; }
+.card { background: #121a30; border: 1px solid #1e2740; border-radius: .6rem; padding: .8rem 1rem; }
+.card .label { color: #9fb3d9; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; }
+.card .value { font-size: 1.25rem; font-weight: 700; margin-top: .2rem; }
+.spark { width: 100%; height: 60px; color: #5ec8ff; }
+.meta { color: #9fb3d9; font-size: .85rem; margin-top: .5rem; }
+a { color: #5ec8ff; }
+.disclaimer { margin-top: 2rem; padding: .8rem; background: #1a1208; border: 1px solid #4a3a1a; border-radius: .6rem; color: #e0c080; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>Shapla — Bangladesh market intelligence <span class="badge">VERIFIED</span></h1>
+<p class="meta">As of Nov 30, 2026 at 2:40 PM · Regime exchange-set-parameters-2026 · 384 instruments · 21 sectors</p>
+
+<h2>Market</h2>
+<div class="grid">
+  <div class="card"><div class="label">DSEX</div><div class="value">5564.26</div><div class="meta">+0.07%</div></div>
+  <div class="card"><div class="label">Breadth ratio</div><div class="value">42.9%</div></div>
+  <div class="card"><div class="label">Breadth thrust</div><div class="value">-12.2%</div></div>
+  <div class="card"><div class="label">Turnover velocity</div><div class="value">13.66 bps</div></div>
+  <div class="card"><div class="label">Avg ticket</div><div class="value">39498 BDT</div></div>
+  <div class="card"><div class="label">VWAP proxy</div><div class="value">32.28</div></div>
+</div>
+<svg viewBox="0 0 320 60" class="spark" preserveAspectRatio="none"><polyline points="0.0,55.2 1.3,53.2 2.7,54.5 4.0,56.7 5.4,57.5 6.7,55.6 8.1,52.6 9.4,53.7 10.8,52.5 12.1,54.2 13.4,56.5 14.8,58.5 16.1,59.7 17.5,60.0 18.8,57.4 20.2,58.1 21.5,56.9 22.9,57.7 24.2,58.1 25.5,57.9 26.9,55.4 28.2,52.4 29.6,53.0 30.9,53.1 32.3,50.9 33.6,50.6 35.0,53.8 36.3,53.7 37.6,53.4 39.0,52.4 40.3,52.8 41.7,48.6 43.0,45.5 44.4,44.6 45.7,44.8 47.1,45.1 48.4,46.6 49.7,46.1 51.1,42.9 52.4,41.0 53.8,42.1 55.1,40.0 56.5,37.0 57.8,36.0 59.2,37.7 60.5,38.0 61.8,33.5 63.2,28.7 64.5,17.8 65.9,18.4 67.2,19.4 68.6,22.2 69.9,25.1 71.3,25.0 72.6,20.4 73.9,20.9 75.3,20.3 76.6,17.8 78.0,25.3 79.3,21.4 80.7,32.8 82.0,32.9 83.4,37.4 84.7,50.0 86.1,42.8 87.4,34.7 88.7,34.6 90.1,30.4 91.4,33.1 92.8,31.2 94.1,35.0 95.5,33.3 96.8,35.7 98.2,37.9 99.5,40.8 100.8,35.7 102.2,38.5 103.5,44.4 104.9,43.8 106.2,42.0 107.6,33.2 108.9,36.5 110.3,35.7 111.6,38.0 112.9,36.6 114.3,36.5 115.6,37.0 117.0,37.8 118.3,36.5 119.7,34.2 121.0,34.2 122.4,33.3 123.7,34.1 125.0,33.7 126.4,33.2 127.7,34.9 129.1,36.1 130.4,35.4 131.8,36.0 133.1,37.0 134.5,37.8 135.8,38.5 137.1,39.3 138.5,38.0 139.8,37.3 141.2,37.2 142.5,38.2 143.9,39.5 145.2,39.0 146.6,38.4 147.9,36.1 149.2,32.6 150.6,32.2 151.9,30.2 153.3,28.4 154.6,26.4 156.0,24.6 157.3,22.4 158.7,24.2 160.0,22.2 161.3,22.3 162.7,22.1 164.0,16.4 165.4,15.6 166.7,17.5 168.1,16.6 169.4,14.5 170.8,15.6 172.1,20.3 173.4,17.5 174.8,16.9 176.1,14.9 177.5,11.3 178.8,11.1 180.2,8.9 181.5,10.0 182.9,7.6 184.2,6.9 185.5,7.9 186.9,8.5 188.2,6.7 189.6,4.2 190.9,3.3 192.3,0.8 193.6,0.0 195.0,1.4 196.3,3.8 197.6,3.7 199.0,1.5 200.3,3.0 201.7,6.7 203.0,7.7 204.4,4.7 205.7,1.4 207.1,2.6 208.4,1.7 209.7,1.7 211.1,2.2 212.4,1.8 213.8,3.6 215.1,5.7 216.5,4.4 217.8,1.2 219.2,1.6 220.5,2.3 221.8,3.6 223.2,6.1 224.5,8.3 225.9,8.5 227.2,7.6 228.6,11.1 229.9,15.4 231.3,15.6 232.6,14.8 233.9,17.0 235.3,17.9 236.6,15.8 238.0,14.5 239.3,14.4 240.7,20.1 242.0,19.6 243.4,21.1 244.7,21.2 246.1,22.4 247.4,27.7 248.7,29.9 250.1,24.8 251.4,23.6 252.8,21.5 254.1,18.2 255.5,20.5 256.8,21.1 258.2,18.0 259.5,19.0 260.8,21.5 262.2,21.8 263.5,21.9 264.9,20.5 266.2,21.5 267.6,24.2 268.9,26.2 270.3,27.4 271.6,25.2 272.9,24.6 274.3,25.9 275.6,28.4 277.0,28.2 278.3,27.1 279.7,25.9 281.0,26.9 282.4,27.5 283.7,25.9 285.0,26.9 286.4,28.7 287.7,29.4 289.1,26.9 290.4,27.8 291.8,29.5 293.1,32.3 294.5,35.0 295.8,31.9 297.1,28.0 298.5,28.6 299.8,29.1 301.2,26.7 302.5,26.3 303.9,26.3 305.2,25.4 306.6,25.3 307.9,23.7 309.2,23.2 310.6,22.9 311.9,19.7 313.3,20.1 314.6,18.5 316.0,21.4 317.3,21.8 318.7,20.0 320.0,19.7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+
+<h2>Sector liquidity (turnover-weighted)</h2>
+<table>
+<thead><tr><th>Sector</th><th class="num">Liquidity share</th><th class="num">Weighted return</th><th class="num">Members</th></tr></thead>
+<tbody><tr><td>Textile</td><td>25.4%</td><td>+4.00%</td><td>57</td></tr><tr><td>Bank</td><td>13.7%</td><td>+0.64%</td><td>31</td></tr><tr><td>Insurance</td><td>11.2%</td><td>+3.09%</td><td>58</td></tr><tr><td>PharmaChem</td><td>9.8%</td><td>-0.76%</td><td>34</td></tr><tr><td>FuelPower</td><td>8.7%</td><td>-3.42%</td><td>22</td></tr><tr><td>Engineering</td><td>6.1%</td><td>-0.49%</td><td>42</td></tr><tr><td>Misc</td><td>5.5%</td><td>-2.33%</td><td>13</td></tr><tr><td>FoodAllied</td><td>3.6%</td><td>-0.85%</td><td>20</td></tr><tr><td>Financial In</td><td>3.0%</td><td>-0.58%</td><td>20</td></tr><tr><td>MutFund</td><td>2.9%</td><td>+0.15%</td><td>31</td></tr><tr><td>Ceramic</td><td>2.2%</td><td>+4.82%</td><td>5</td></tr><tr><td>IT</td><td>1.7%</td><td>-1.83%</td><td>10</td></tr></tbody>
+</table>
+
+<h2>Cross-sectional alpha (top 10)</h2>
+<table>
+<thead><tr><th>Ticker</th><th class="num">Score</th><th class="num">Change</th><th class="num">Close in range</th></tr></thead>
+<tbody><tr><td>SAIHAMCOT</td><td>89.8</td><td>+9.70%</td><td>100%</td></tr><tr><td>HWAWELLTEX</td><td>85.7</td><td>+9.95%</td><td>100%</td></tr><tr><td>BNIPLC</td><td>76.8</td><td>+9.08%</td><td>90%</td></tr><tr><td>SPCERAMICS</td><td>75.6</td><td>+6.27%</td><td>84%</td></tr><tr><td>FEKDIL</td><td>70.7</td><td>+4.80%</td><td>86%</td></tr><tr><td>SONARGAON</td><td>69.3</td><td>+5.06%</td><td>91%</td></tr><tr><td>SIPLC</td><td>67.6</td><td>+5.18%</td><td>86%</td></tr><tr><td>AGRANINS</td><td>66.6</td><td>+6.59%</td><td>75%</td></tr><tr><td>ACFL</td><td>66.0</td><td>+4.06%</td><td>79%</td></tr><tr><td>SAIHAMTEX</td><td>65.7</td><td>+3.35%</td><td>83%</td></tr></tbody>
+</table>
+
+<h2>Research</h2>
+<p>Deflated Sharpe gate is not met on one year of public data (36.55% probability of a positive true Sharpe). See the
+<a href="paper/2026-11-30_bangladesh_index_signals.md">generated research report</a> for the negative result and the
+<a href="paper/2026-11-30_bangladesh_index_signals.md">working paper</a>.</p>
+<p>Pre-registered experiments, backtest engine, risk lab and paper-trading ledger are in the Rust terminal (<code>shapla-app</code>).</p>
+
+<div class="disclaimer">
+Research only — not investment advice. Market data may be delayed, incomplete or unofficial.
+Verified rule values are in <a href="docs/REGIME_SOURCES.md">docs/REGIME_SOURCES.md</a>.
+Past performance does not guarantee future results; full capital loss is possible.
+</div>
+</body>
+</html>

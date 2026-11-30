@@ -1,0 +1,21 @@
+# Copy to ~/.config/shapla/config.toml and edit.
+theme = "shapla-dark"        # shapla-dark | paper-light | high-contrast | colorblind
+number_mode = "indian"        # indian (lakh/crore) | international (millions/billions)
+refresh_secs = 30             # respect feed crawl-delay (TBS asks for >=10s)
+
+# Optional: replace the built-in RSS feeds with your own.
+# [[rss_feeds]]
+# name = "TBS Economy"
+# url = "https://www.tbsnews.net/economy/rss.xml"
+# [[rss_feeds]]
+# name = "Daily Star"
+# url = "https://www.thedailystar.net/frontpage/rss.xml"
+
+# Optional: point at an open-data mirror or a licensed endpoint.
+# worldbank_gdp_url = "https://api.worldbank.org/v2/country/BGD;IND;PAK;LKA;VNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100&date=2023:2025"
+# worldbank_cpi_url = "https://api.worldbank.org/v2/country/BGD;IND;PAK;LKA;VNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=100&date=2023:2025"
+
+# Optional licensed feed for fundamentals, depth, dividends and district stats.
+# See docs/LICENSED_FEED.md for the JSON schema.
+# licensed_url = "https://your-feed.example/shapla/snapshot"
+# licensed_key_env = "SHAPLA_FEED_KEY"
