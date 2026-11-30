@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+┏ Sources & health  1 live · 0 unavailable ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃SOURCE                DOMAIN                    STATUS     LATENCY  ERRORS   NOTE                                                                             ┃
+┃GEO boundaries        HDX COD-AB BGD            ● OK           0ms       0   Real simplified polygons embedded (8/64/507)                                     ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┃                                                                                                                                                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+╭ Data integrity ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│Active providers: DSE snapshot, Bangladesh Bank, RSS headlines, World Bank, embedded GEO boundaries.                                                          │
+│DSE data is delayed and unofficial; its robots.txt disallows /api. Verify terms before relying on it.                                                         │
+│Freshness dot: green live · amber stale · red unavailable. Every panel shows its source badge.                                                                │
+│Consumed: 3 indices · 383 prices · 60 movers · 11 rates · 2 macro series · 30 headlines                                                                       │
+│Quality checks: 383 quotes clean · tiered circuit from verified regimes.yaml                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ Sources & Health │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t them

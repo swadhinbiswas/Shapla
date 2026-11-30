@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+  MACRO  CPI 9.88%  GDP 5.78%
+
+┏ Key series  World Bank · real ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Latest print  real ─────────────────────────────────────────────╮
+┃GDP growth            5.78 %     ▁▃█                                                       ┃│GDP growth            5.78  ▲                                    │
+┃CPI inflation         9.88 %     ▁█▆                                                    ⢀⠔⠊┃│CPI inflation         9.88  ▼                                    │
+┃                                                                                     ⢀⡠⠊⠁  ┃│source: World Bank fixture                                       │
+┃                                                                                   ⡠⠔⠁     ┃│                                                                 │
+┃                                                                                ⢀⠔⠊        ┃│                                                                 │
+┃                                                                             ⢀⡠⠊⠁          ┃│                                                                 │
+┃                                                                           ⡠⠔⠁             ┃│                                                                 │
+┃                                                                        ⢀⠔⠊                ┃│                                                                 │
+┃                                                                     ⢀⡠⠊⠁                  ┃│                                                                 │
+┃                                                                   ⡠⠒⠁                     ┃│                                                                 │
+┃                                                                ⣀⠔⠉                        ┃│                                                                 │
+┃                                                             ⢀⠤⠊                           ┃│                                                                 │
+┃                                                           ⡠⠒⠁                             ┃│                                                                 │
+┃                                                        ⣀⠔⠉                                ┃│                                                                 │
+┃                                                     ⢀⠤⠊                                   ┃│                                                                 │
+┃                                                   ⡠⠒⠁                                     ┃│                                                                 │
+┃                                                ⣀⠔⠉                                        ┃│                                                                 │
+┃                                             ⣀⠤⠊                                           ┃│                                                                 │
+┃                                       ⢀⣀⠤⠒⠊⠉                                              ┃│                                                                 │
+┃                                 ⢀⣀⠤⠔⠒⠉⠁                                                   ┃│                                                                 │
+┃                            ⣀⡠⠤⠒⠉⠁                                                         ┃│                                                                 │
+┃                      ⢀⡠⠤⠒⠊⠉                                                               ┃│                                                                 │
+┃                ⢀⣀⠤⠔⠒⠉⠁                                                                    ┃│                                                                 │
+┃           ⣀⡠⠤⠒⠉⠁                                                                          ┃│                                                                 │
+┃     ⣀⡠⠤⠒⠊⠉                                                                                ┃│                                                                 │
+┃⣀⠤⡔⠒⡉ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰─────────────────────────────────────────────────────────────────╯
+╭ News context  derived from headlines ────────────────────────────────────────╮╭ Peer comparison  World Bank · live ──────────────────────────────────────────╮
+│LIVE mentions      30  +0.01                                                  ││COUNTRY         GDP%    CPI%  FX                                              │
+│BANK mentions       4  +0.31                                                  ││Requires World Bank API                                                       │
+│CPI mentions        4  +0.12                                                  ││                                                                              │
+│TRADE mentions      2  +0.00                                                  ││                                                                              │
+│BOND mentions       1  +0.00                                                  ││                                                                              │
+│POWER mentions      1  -0.76                                                  ││                                                                              │
+│                                                                              ││                                                                              │
+│                                                                              ││                                                                              │
+│                                                                              ││                                                                              │
+│                                                                              ││                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────╯
+ Macro │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme · S src ·

@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+┏ Headline sentiment  derived ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Topic heat  from tags ───────────────────────╮╭ Decision read  derived ───────────────────╮
+┃Positive   6   20.0%                                             ┃│BANK          4 positive  0.3                 ││MARKET REGIME                              │
+┃Neutral   18   60.0%                                             ┃│CPI           4 neutral  0.1                  ││Feeds unavailable                          │
+┃Negative   6   20.0%                                             ┃│TRADE         2 neutral  0.0                  ││ERP: needs DS30 yield                      │
+┃Net tone +0.01 · neutral                                         ┃│BOND          1 neutral  0.0                  ││                                           │
+┃                                                                 ┃│POWER         1 negative -0.8                 ││DATA AVAILABILITY                          │
+┃                                                                 ┃│                                              ││GEO boundaries    live                     │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┃                                                                 ┃│                                              ││                                           │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰──────────────────────────────────────────────╯│                                           │
+╭ Sentiment tape  newest → oldest ────────────────────────────────╮╭ Macro pulse  World Bank ─────────────────────╮│                                           │
+│                               ⡇                            ⡇   ⢸││GDP growth         5.78 ▁▃█                   ││                                           │
+│                              ⢰⢹                           ⢰⢹   ⡎││CPI inflation      9.88 ▁█▆                   ││                                           │
+│                              ⢸⢸                           ⢸⢸   ⡇││                                              ││                                           │
+│                        ⢀     ⡸ ⡇         ⢀        ⡀       ⡸ ⡇ ⢀⠇││                                              ││                                           │
+│                        ⡜⡄    ⡇ ⢇         ⢸⡄      ⢠⢣       ⡇ ⢇ ⢸ ││                                              ││                                           │
+│                       ⢠⠃⡇    ⡇ ⢸         ⡇⡇      ⢸⠘⡄      ⡇ ⢸ ⢸ ││                                              ││                                           │
+│                       ⡸ ⢸   ⢸  ⠸⡀        ⡇⢸      ⡇ ⢇     ⢸  ⠸⡀⡇ ││                                              ││                                           │
+│                       ⡇ ⠘⡄  ⢸   ⡇       ⢰⠁⠘⡄    ⢠⠃ ⢸     ⢸   ⡇⡇ ││                                              ││                                           │
+│                      ⢸   ⡇  ⡜   ⢇       ⢸  ⡇    ⢸   ⡇    ⡜   ⢧⠃ ││                                              ││                                           │
+│    ⢠    ⡄   ⢠⠤⠤⠤⠤⠤⠤⠤⠤⠇   ⠸⠤⠤⠇   ⠸⠤⢤     ⡜  ⠸⠤⠤⠤⠤⠇   ⠸⠤⠤⠤⠤⠇   ⠸  ││                                              ││                                           │
+│    ⡜⡆  ⢰⢱   ⡎                     ⠈⡆    ⡇                       ││                                              ││                                           │
+│    ⡇⢇  ⡎⠸⡀ ⢰⠁                      ⢱   ⢀⠇                       ││                                              ││                                           │
+│   ⢠⠃⢸ ⢠⠃ ⡇ ⡜                       ⠈⡆  ⢸                        ││                                              ││                                           │
+│   ⢸  ⡇⡜  ⢸⢠⠃                        ⢣  ⢸                        ││                                              ││                                           │
+│   ⡎  ⢣⠃  ⠘⡜                         ⠘⡄ ⡇                        ││                                              ││                                           │
+│   ⡇  ⠈    ⠁                          ⠉⠉⠁                        ││                                              ││                                           │
+│  ⢸                                                              ││                                              ││                                           │
+│  ⢸                                                              ││                                              ││                                           │
+│⣀⣀⡇ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀││                                              ││                                           │
+╰─────────────────────────────────────────────────────────────────╯╰──────────────────────────────────────────────╯╰───────────────────────────────────────────╯
+ Signal Analysis │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme

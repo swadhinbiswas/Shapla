@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+┏ News stream  RSS · headlines only ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Filings & notices  headline proxy ────────────────────────╮
+┃21:05  13th National SME Product Fair records Tk14.19cr in sales, Tk20.43cr in orders  ▲         ┃│21:05 TBS Economy   13th National SME Product Fair recor…  │
+┃17:40  Govt plans four types of bonds to reduce reliance on bank borrowing: Khosru  ─            ┃│17:40 TBS Economy   Govt plans four types of bonds to re…  │
+┃12:00  How stay order relief may weaken banks' loan recovery safeguards  ▲                       ┃│12:00 TBS Economy   How stay order relief may weaken ban…  │
+┃07:15  Primitek enters plastic household goods market, targets Tk150cr monthly sales  ─          ┃│07:15 TBS Economy   Primitek enters plastic household go…  │
+┃00:10  EV market shifts into high gear as BYD sales cross 3,000 mark  ─                          ┃│00:10 TBS Economy   EV market shifts into high gear as B…  │
+┃22:00  Soybean oil shortage persists despite price hike, vegetable prices stay high  ─           ┃│22:00 TBS Economy   Soybean oil shortage persists despit…  │
+┃21:55  Soybean oil price hike held back after talks with importers: Minister  ▲                  ┃│21:55 TBS Economy   Soybean oil price hike held back aft…  │
+┃19:10  Gold prices up for 2nd straight day, 22-carat hits Tk198,930 per bhori  ─                 ┃│19:10 TBS Economy   Gold prices up for 2nd straight day,…  │
+┃16:25  Global brands shift hundreds of millions in orders from Bangladesh to India amid unr…  ─  ┃│16:25 TBS Economy   Global brands shift hundreds of mill…  │
+┃10:30  The widening governance gap  ─                                                            ┃│10:30 TBS Economy   The widening governance gap            │
+┃09:30  New FDI scheme offers $12,500 for every $1m investment brought into Bangladesh  ▲         ┃│09:30 TBS Economy   New FDI scheme offers $12,500 for ev…  │
+┃23:45  29 restaurants found evading VAT on online sales  ▼                                       ┃│23:45 TBS Economy   29 restaurants found evading VAT on …  │
+┃23:30  Boeings, more cotton imports, nothing could stop US tariff  ▼                             ┃│23:30 TBS Economy   Boeings, more cotton imports, nothin…  │
+┃20:00  Cenbank selects 640 young entrepreneurs for collateral-free loans of up to Tk20 lakh  ─   ┃│20:00 TBS Economy   Cenbank selects 640 young entreprene…  │
+┃19:45  Labour minister expects all garment factories to reopen Saturday  ─                       ┃│19:45 TBS Economy   Labour minister expects all garment …  │
+┃19:00  RMG workers get 36-43% wage hike across four grades: Mahdi  ▲                             ┃│19:00 TBS Economy   RMG workers get 36-43% wage hike acr…  │
+┃18:40  'There is scope for discussion': Humaiun on proposed 18% US tariffs on Bangladesh  ─      ┃│18:40 TBS Economy   'There is scope for discussion': Hum…  │
+┃10:00  From surplus to deficit  ─                                                                ┃│10:00 TBS Economy   From surplus to deficit                │
+┃07:20  BB turns to dollar swaps with commercial banks to stabilise exchange rate  ▲              ┃│07:20 TBS Economy   BB turns to dollar swaps with commer…  │
+┃00:05  Bangladesh lost $2.26b to tax abuse by multinationals, rich individuals in 2023 alon…  ─  ┃│00:05 TBS Economy   Bangladesh lost $2.26b to tax abuse …  │
+┃18:00  CU admin identifies 2 molesters  ─                                                        ┃│18:00 Daily Star    CU admin identifies 2 molesters        │
+┃18:00  Rohingya genocide case to proceed  ─                                                      ┃│18:00 Daily Star    Rohingya genocide case to proceed      │
+┃18:00  Need 1 week to assess situation  ─                                                        ┃│18:00 Daily Star    Need 1 week to assess situation        │
+┃18:00  Wasfia 1st Bangladeshi to conquer K2  ─                                                   ┃│18:00 Daily Star    Wasfia 1st Bangladeshi to conquer K2   │
+┃03:00  CU sexual assault: Fingers pointed at BCL men  ▼                                          ┃│03:00 Daily Star    CU sexual assault: Fingers pointed a…  │
+┃18:00  Noab hikes newspaper price by Tk 2 from Jul 25  ─                                         ┃│18:00 Daily Star    Noab hikes newspaper price by Tk 2 f…  │
+┃18:00  Yet-to-start mega projects: Consider putting them on hold  ▼                              ┃│18:00 Daily Star    Yet-to-start mega projects: Consider…  │
+┃18:00  ‘You cannot remain silent’  ─                                                             ┃│18:00 Daily Star    ‘You cannot remain silent’             │
+┃18:00  Electricity crisis may worsen  ▼                                                          ┃│18:00 Daily Star    Electricity crisis may worsen          │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰───────────────────────────────────────────────────────────╯
+╭ Trending tags ───────────────────────────────────────────────╮╭ Movers tag ──────────────────────────────────╮╭ AI summary  feature flag OFF ────────────────╮
+│LIVE            30 mentions                                   ││1JANATAMF   ▲ 3.23%                           ││Opt in with --features ai --ai.               │
+│BANK            4 mentions                                    ││1STPRIMFMF  ▲ 4.42%                           ││Set OPENAI_API_KEY, then run :ai.             │
+│CPI             4 mentions                                    ││ACMEPL      ▲ 3.25%                           ││Headlines only; no notes or holdings are sent.│
+│TRADE           2 mentions                                    ││ACTIVEFINE  ▼ 4.26%                           ││                                              │
+│BOND            1 mentions                                    ││ANLIMAYARN  ▲ 3.57%                           ││                                              │
+│POWER           1 mentions                                    ││BDLAMPS     ▼ 3.31%                           ││                                              │
+│                                                              ││                                              ││                                              │
+│                                                              ││                                              ││                                              │
+│                                                              ││                                              ││                                              │
+│                                                              ││                                              ││                                              │
+╰──────────────────────────────────────────────────────────────╯╰──────────────────────────────────────────────╯╰──────────────────────────────────────────────╯
+ News & Filings │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme

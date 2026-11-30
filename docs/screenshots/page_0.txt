@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+┏ Event calendar  next 7 days ━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Morning brief  auto-generated ────────────────────────╮╭ Notes  Ctrl+N ────────────────────────────╮
+┃12-06 AUCTION T-bill auction · 91/182/364d (BB)         ┃│NEXT SESSION 2026-11-29  pre 09:55 · open 10:00 · close││                                           │
+┃12-13 AUCTION T-bill auction · 91/182/364d (BB)         ┃│PREV 2026-11-25  turnover 9.2K BDT · 234406 trades · 53││                                           │
+┃12-20 AUCTION T-bill auction · 91/182/364d (BB)         ┃│Shapla Morning Brief                                   ││                                           │
+┃12-27 AUCTION T-bill auction · 91/182/364d (BB)         ┃│                                                       ││                                           │
+┃12-01 AUCTION T-bill auction · 91/182/364d (BB)         ┃│_Generated from live exchange data; delayed/unoffici…  ││                                           │
+┃12-08 AUCTION T-bill auction · 91/182/364d (BB)         ┃│                                                       ││                                           │
+┃12-15 AUCTION T-bill auction · 91/182/364d (BB)         ┃│WHAT CHANGED                                           ││                                           │
+┃12-22 AUCTION T-bill auction · 91/182/364d (BB)         ┃│                                                       ││                                           │
+┃                                                        ┃│- DSEX 5,526.38 (▼ 0.13%)                              ││                                           │
+┃                                                        ┃│- DS30 2,090.77 (▼ 0.26%)                              ││                                           │
+┃                                                        ┃│- DSES 1,062.94 (▼ 0.21%)                              ││                                           │
+┃                                                        ┃│- USD/BDT 124.75                                       ││                                           │
+┃                                                        ┃│- Gainers: TUNGHAI 5.70 (▲ 9.62%), ICBAMCL2ND 13.90 …  ││                                           │
+┃                                                        ┃│- Losers: MPETROLEUM 205.50 (▼ 8.71%), PLFSL 1.50 (▼…  ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│TODAY'S CALENDAR                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│- 2026-12-06  — T-bill auction · 91/182/364d (BB)      ││                                           │
+┃                                                        ┃│- 2026-12-13  — T-bill auction · 91/182/364d (BB)      ││                                           │
+┃                                                        ┃│- 2026-12-20  — T-bill auction · 91/182/364d (BB)      ││                                           │
+┃                                                        ┃│- 2026-12-27  — T-bill auction · 91/182/364d (BB)      ││                                           │
+┃                                                        ┃│- 2026-12-01  — T-bill auction · 91/182/364d (BB)      ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│RISKS TO WATCH                                         ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│- Breadth: 149 advances / 176 declines                 ││                                           │
+┃                                                        ┃│- CPI inflation: 9.9%                                  ││                                           │
+┃                                                        ┃│- Verify all figures against primary sources before …  ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┃                                                        ┃│                                                       ││                                           │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰───────────────────────────────────────────────────────╯╰───────────────────────────────────────────╯
+ Calendar & Brief │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t them

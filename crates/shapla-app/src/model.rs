@@ -42,6 +42,7 @@ impl Page {
             'Q' => Page::Quant,
             'R' => Page::Research,
             'A' => Page::Analysis,
+            'S' => Page::Sources,
             '?' => Page::Help,
             _ => return None,
         })

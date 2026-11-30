@@ -1,5 +1,9 @@
 # Shapla Terminal
 
+<p align="center">
+  <img src="assets/logo/shapla-mascot.png" alt="Shapla mascot" width="180">
+</p>
+
 A Bloomberg-style terminal for Bangladesh markets, built for research. The terminal is the main dashboard. Everything else in this repo, the Python library, the dataset, the static site, the report and the working paper, comes from the same engine and the same data. If a number appears on the website or in a report, it started right here in the TUI.
 
 One keyboard-driven screen for capital markets, banking, macro economy, geography, news and decisions.
@@ -13,6 +17,14 @@ One keyboard-driven screen for capital markets, banking, macro economy, geograph
  | Rates & FX | News | Calendar | 1-0 pages | / find | : cmd | q quit          |
  +-----------------------------------------------------------------------------+
 ```
+
+## Screenshots
+
+The whole terminal, rendered from committed real fixtures:
+
+![Shapla demo](docs/shapla.gif)
+
+A single image with all 15 pages is in [docs/screenshots/contact-sheet.png](docs/screenshots/contact-sheet.png). Individual page PNGs and the plain text captures live in `docs/screenshots/`. Regenerate them with `./packaging/screenshots.sh`.
 
 ## Where things live
 
@@ -37,6 +49,8 @@ bdq-data/         versioned dataset with SHA-256 manifest
 paper/            working paper from real data
 reports/          dated generated research reports
 site/             published static HTML dashboard
+assets/logo/      mascot logo
+docs/screenshots/ rendered page gallery
 data/seed/geo/    curated EPZ, port and power plant CSVs
 docs/             architecture, data sources, methodology and decisions
 assets/themes/    nine TOML themes

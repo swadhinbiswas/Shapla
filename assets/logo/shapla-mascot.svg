@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Shapla mascot">
+  <title>Shapla mascot</title>
+  <rect width="512" height="512" rx="96" fill="#0B1210"/>
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#1E3B34" stroke-width="6"/>
+
+  <!-- lily pads -->
+  <ellipse cx="130" cy="372" rx="86" ry="30" fill="#1B6E5A" transform="rotate(-16 130 372)"/>
+  <ellipse cx="386" cy="380" rx="78" ry="28" fill="#165A49" transform="rotate(14 386 380)"/>
+  <path d="M130 372 L206 344" stroke="#0B1210" stroke-width="7"/>
+
+  <!-- terminal body -->
+  <rect x="116" y="196" width="280" height="190" rx="20" fill="#10231F" stroke="#2E8E73" stroke-width="6"/>
+  <rect x="116" y="196" width="280" height="42" rx="20" fill="#164C3E"/>
+  <circle cx="146" cy="217" r="8" fill="#E9B84B"/>
+  <circle cx="174" cy="217" r="8" fill="#5EC8A8"/>
+  <circle cx="202" cy="217" r="8" fill="#E36C6C"/>
+  <path d="M142 270 h34 l-14 18 h18" fill="none" stroke="#E9B84B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="206" y="286" width="14" height="24" fill="#E9B84B"/>
+
+  <!-- water lily petals -->
+  <g transform="translate(256 150)">
+    <ellipse cx="0" cy="-58" rx="30" ry="64" fill="#F7E6F1" stroke="#C86FA8" stroke-width="4"/>
+    <ellipse cx="-54" cy="-34" rx="30" ry="62" fill="#F3D9E8" stroke="#C86FA8" stroke-width="4" transform="rotate(-52)"/>
+    <ellipse cx="54" cy="-34" rx="30" ry="62" fill="#F3D9E8" stroke="#C86FA8" stroke-width="4" transform="rotate(52)"/>
+    <ellipse cx="-70" cy="22" rx="27" ry="54" fill="#EDC9DE" stroke="#C86FA8" stroke-width="4" transform="rotate(-84)"/>
+    <ellipse cx="70" cy="22" rx="27" ry="54" fill="#EDC9DE" stroke="#C86FA8" stroke-width="4" transform="rotate(84)"/>
+    <circle cx="0" cy="0" r="34" fill="#E9B84B"/>
+    <circle cx="0" cy="0" r="18" fill="#F6D77E"/>
+  </g>
+
+  <!-- eyes and smile on the terminal -->
+  <circle cx="222" cy="316" r="10" fill="#D7E3DE"/>
+  <circle cx="290" cy="316" r="10" fill="#D7E3DE"/>
+  <path d="M226 350 q30 24 60 0" fill="none" stroke="#5EC8A8" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+┏ Filters  s sort · f filter ┓╭ Results  383 matches ──────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+┃Sector      All             ┃│TICKER            PRICE     CHG%   TURNOVER    VOLUME    P/E  YIELD DAY RANGE SECTOR                                            │
+┃Category    All             ┃│TUNGHAI            5.70  ▲ 9.62%     17.66M     3.19M    N/A    N/A    █ 100% Textile                                           │
+┃P/E min/max 0 – 100         ┃│ICBAMCL2ND        13.90  ▲ 9.45%     72.01M     5.26M    N/A    N/A    █ 100% MutFund                                           │
+┃Yield min   0.0%            ┃│ICBEPMF1S1         5.80  ▲ 9.43%      5.13M    914.1K    N/A    N/A    █ 100% MutFund                                           │
+┃Sort        col 2 ↓         ┃│BEXIMCO           26.20  ▲ 9.17%    485.57M    19.13M    N/A    N/A    ▇  92% Misc                                              │
+┃—                           ┃│RENWICKJA        819.40  ▲ 7.49%     11.63M     14.2K    N/A    N/A    █ 100% Engineering                                       │
+┃j/k  move cursor            ┃│MALEKSPIN         63.60  ▲ 6.35%    334.13M     5.40M    N/A    N/A    ▇  92% Textile                                           │
+┃s    toggle sort            ┃│TITASGAS          23.50  ▲ 6.33%     69.91M     3.05M    N/A    N/A    ▇  88% FuelPower                                         │
+┃Enter open stock            ┃│MATINSPINN       132.80  ▲ 5.99%     93.48M    715.4K    N/A    N/A    ▇  87% Textile                                           │
+┃                            ┃│SAIHAMTEX         58.00  ▲ 5.84%    149.84M     2.63M    N/A    N/A    ▇  87% Textile                                           │
+┃                            ┃│SHEPHERD          13.10  ▲ 5.65%     40.28M     3.11M    N/A    N/A    ▆  78% Textile                                           │
+┃                            ┃│HFL               10.30  ▲ 5.10%      1.05M    104.3K    N/A    N/A    ▇  86% Textile                                           │
+┃10d turnover · real         ┃│KTL               13.10  ▲ 4.80%     13.41M     1.04M    N/A    N/A    ▇  91% Textile                                           │
+┃ ▁▂▄▃▂█▄▆▄▁    ⢸            ┃│REGENTTEX          6.60  ▲ 4.76%      6.62M    994.1K    N/A    N/A    ▅  57% Textile                                           │
+┃               ⡸⡆           ┃│DOMINAGE          72.20  ▲ 4.49%    159.69M     2.24M    N/A    N/A    ▇  87% Engineering                                       │
+┃               ⡇⡇           ┃│ICBSONALI1         7.00  ▲ 4.48%     20.18M     2.90M    N/A    N/A    ▆  67% MutFund                                           │
+┃               ⡇⢇           ┃│1STPRIMFMF        44.90  ▲ 4.42%     51.90M     1.17M    N/A    N/A    █  95% MutFund                                           │
+┃               ⡇⢸           ┃│SICL              38.00  ▲ 4.40%     33.38M    888.0K    N/A    N/A    ▆  78% Insurance                                         │
+┃              ⢰⠁⢸           ┃│NEWLINE            4.80  ▲ 4.35%     320.0K     68.1K    N/A    N/A    █ 100% Textile                                           │
+┃              ⢸ ⠈⡆          ┃│SAPORTL           60.40  ▲ 4.32%     41.77M    696.6K    N/A    N/A    ▇  92% ServRealEst                                       │
+┃              ⢸  ⡇   ⢰      ┃│ICB3RDNRB          5.50  ▲ 3.77%      2.69M    494.9K    N/A    N/A    ▆  67% MutFund                                           │
+┃              ⡜  ⢇   ⡇⡇     ┃│ZAHINTEX           8.40  ▲ 3.70%     753.0K     91.5K    N/A    N/A    ▆  75% Textile                                           │
+┃              ⡇  ⢸  ⢰⠁⢱     ┃│POWERGRID         37.00  ▲ 3.64%     10.27M    281.2K    N/A    N/A    ▇  83% FuelPower                                         │
+┃              ⡇  ⢸  ⡜ ⠸⡀    ┃│LEGACYFOOT        68.60  ▲ 3.63%     14.75M    218.2K    N/A    N/A    ▆  76% Tannery                                           │
+┃              ⡇  ⠈⡆ ⡇  ⡇    ┃│BDWELDING         11.50  ▲ 3.60%     662.0K     57.4K    N/A    N/A    ▃  33% FuelPower                                         │
+┃             ⢸    ⡇⢸   ⢸    ┃│ANLIMAYARN        34.80  ▲ 3.57%     15.65M    455.7K    N/A    N/A    ▅  57% Textile                                           │
+┃             ⢸    ⢇⡎   ⠈⡆   ┃│ACMEPL            28.60  ▲ 3.25%    377.03M    13.57M    N/A    N/A    ▆  71% PharmaChem                                        │
+┃     ⢀⢧      ⢸    ⢸⠃    ⢇   ┃│1JANATAMF          3.20  ▲ 3.23%      3.46M     1.10M    N/A    N/A    █ 100% MutFund                                           │
+┃     ⢸⠘⡄     ⡜    ⠈     ⢸   ┃│POPULAR1MF         3.30  ▲ 3.12%      1.02M    311.1K    N/A    N/A    █ 100% MutFund                                           │
+┃     ⡇ ⢣     ⡇          ⠈⡆  ┃│ITC               46.30  ▲ 3.12%     80.40M     1.77M    N/A    N/A    ▇  92% IT                                                │
+┃    ⢰⠁ ⠘⡄    ⡇           ⡇  ┃│SEMLFBSLGF         7.00  ▲ 2.94%      7.20M     1.03M    N/A    N/A    ▆  75% MutFund                                           │
+┃    ⡎   ⢣   ⢀⠇           ⢸  ┃│LRBDL             11.40  ▲ 2.70%      1.15M    100.5K    N/A    N/A    ▅  50% FuelPower                                         │
+┃   ⢠⠃   ⠘⡄  ⢸            ⠸⡀ ┃│LRGLOBMF1          3.90  ▲ 2.63%     246.0K     63.5K    N/A    N/A    █ 100% MutFund                                           │
+┃   ⡸     ⢣  ⢸             ⡇ ┃│MBL1STMF           7.80  ▲ 2.63%      5.71M    736.2K    N/A    N/A    ▆  67% MutFund                                           │
+┃  ⢀⠇      ⢇ ⢸             ⢣ ┃│SEAPEARL          32.80  ▲ 2.50%     15.52M    478.4K    N/A    N/A    ▅  59% TravelLeisur                                      │
+┃ ⢀⠎       ⠈⡆⡎             ⢸ ┃│DULAMIACOT       187.50  ▲ 2.46%      2.36M     12.4K    N/A    N/A    ▂  12% Textile                                           │
+┃⢀⠎         ⠘⡇             ⠈⡆┃│GREENDELMF         4.20  ▲ 2.44%      2.58M    614.7K    N/A    N/A    ▅  50% MutFund                                           │
+┃⠊                          ⡇┃│ENVOYTEX          81.30  ▲ 2.26%    115.49M     1.41M    N/A    N/A    ▅  56% Textile                                           │
+┃⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀ ⡀⢸┃│MAKSONSPIN         4.70  ▲ 2.17%     311.0K     68.1K    N/A    N/A    █ 100% Textile                                           │
+┃                            ┃│RDFOOD            23.50  ▲ 2.17%     15.49M    675.3K    N/A    N/A    █ 100% FoodAllied                                        │
+┃A/D 143/182   44%           ┃│PF1STMF            9.70  ▲ 2.11%     16.83M     1.74M    N/A    N/A    ▆  67% MutFund                                           │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ Screener │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme · S sr

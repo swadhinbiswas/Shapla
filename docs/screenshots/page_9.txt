@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+  PORTFOLIO  Value ৳0.00  Cost ৳0.00  P&L ৳0.00  ─ 0.00%  Watchlist: GP, BRACBANK SCENARIO BASE → ৳0.00 (+0.0%) · Div/yr: requires dividend feed
+
+
+┏ Holdings  CSV import via :import ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Sector exposure  watchlist mix ─────────────────────────────────╮
+┃TICKER           QTY      AVG     LAST       VALUE        P&L                              ┃│Bank            50.0%                                            │
+┃GP                 —        —   225.90 no position    ▲ 0.22%                              ┃│                                                                 │
+┃BRACBANK           —        —    66.40 no position    ▼ 0.15%                              ┃│Telecom         50.0%                                            │
+┃Watchlist only — use :buy SYM QTY [PRICE] or --import positions.csv                        ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┃                                                                                           ┃│                                                                 │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰─────────────────────────────────────────────────────────────────╯
+╭ Alerts  0/3 fired · e toggles ───────────────────────────────────────────────╮╭ Notes  Ctrl+N edit ──────────────────────────────────────────────────────────╮
+│[x] DSEX above 6,000        index:DSEX > 6000                                 ││                                                                              │
+│[x] USD/BDT above 130       rate:USD/BDT > 130                                ││                                                                              │
+│[ ] Any circuit breaker hit circuit:any                                       ││                                                                              │
+│                                                                              ││                                                                              │
+│                                                                              ││                                                                              │
+│                                                                              ││                                                                              │
+│                                                                              ││                                                                              │
+│                                                                              ││                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────╯
+ Portfolio │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme · S s

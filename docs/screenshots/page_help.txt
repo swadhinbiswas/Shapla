@@ -1,0 +1,45 @@
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+┏ Key bindings ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ About Shapla ────────────────────────────────────────────────────────────────╮
+┃1 – 0             Switch page (on GEO: toggle layers 1–9)                     ┃│SHAPLA TERMINAL                                                               │
+┃A                 Signal Analysis (derived from real feeds)                   ┃│Bangladesh Intelligence · v0.1.0                                              │
+┃Q                 Quant Workbench (microstructure, alpha, risk)               ┃│                                                                              │
+┃R                 BD Quant Research (backtest engine, risk, validation, regist┃│A keyboard-first decision terminal for capital markets,                       │
+┃:paper            Seal today's signals into the hash-chained ledger           ┃│banking, macro economy, geography and news.                                   │
+┃:report           Write a Markdown research report from real index history    ┃│                                                                              │
+┃S                 Sources & Health                                            ┃│DISCLAIMER                                                                    │
+┃Tab / Shift+Tab   Cycle panel focus                                           ┃│Data may be delayed, incomplete or unofficial. Always                         │
+┃h j k l / arrows  Move selection / pan chart                                  ┃│verify against primary sources before acting.                                 │
+┃Enter             Drill into stock / division → district                      ┃│Nothing here is investment advice.                                            │
+┃v                 GEO: cycle division → district → upazila                    ┃│                                                                              │
+┃Esc               GEO: back to division · otherwise Command Center            ┃│Themes: shapla-dark · paper-light · high-contrast · colorblind                │
+┃/                 Fuzzy search tickers                                        ┃│Locale: BDT (৳), Asia/Dhaka (UTC+6), lakh/crore grouping                      │
+┃:                 Command palette                                             ┃│Market week: Sunday–Thursday, 10:00–14:30 BST                                 │
+┃[ ]               Chart timeframe                                             ┃│                                                                              │
+┃c / i             Chart type / indicators                                     ┃│                                                                              │
+┃+ - / x           Zoom / crosshair                                            ┃│                                                                              │
+┃s / f             Sort / filter tables                                        ┃│                                                                              │
+┃w                 Add to watchlist                                            ┃│                                                                              │
+┃Ctrl+N            Edit note for current ticker                                ┃│                                                                              │
+┃e                 Export the current page (export(s)/ dir)                    ┃│                                                                              │
+┃a                 Portfolio: arm/mute the selected alert                      ┃│                                                                              │
+┃:stress tbill|fx|bank|offApply an explicit scenario to real holdings          ┃│                                                                              │
+┃:alert LBL|cond   index:/rate:/price: > <, circuit:any, disclosure:any        ┃│                                                                              │
+┃:alerts reset     Re-arm all alerts                                           ┃│                                                                              │
+┃:unwatch SYM      Remove a ticker from the watchlist                          ┃│                                                                              │
+┃:export kind      Write brief/CSV/text snapshot to exports/                   ┃│                                                                              │
+┃:ai               Request AI summary (opt-in, AI-generated)                   ┃│                                                                              │
+┃r / t / m         Refresh / theme / number mode                               ┃│                                                                              │
+┃Mouse click       Focus the panel under the cursor                            ┃│                                                                              │
+┃Mouse wheel       Move selection up/down                                      ┃│                                                                              │
+┃Mouse drag        Stock chart: move the crosshair                             ┃│                                                                              │
+┃q                 Quit                                                        ┃│                                                                              │
+┃                                                                              ┃│                                                                              │
+┃                                                                              ┃│                                                                              │
+┃                                                                              ┃│                                                                              │
+┃                                                                              ┃│                                                                              │
+┃                                                                              ┃│                                                                              │
+┃                                                                              ┃│                                                                              │
+┃                                                                              ┃│                                                                              │
+┃                                                                              ┃│                                                                              │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰──────────────────────────────────────────────────────────────────────────────╯
+ Help │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme · S src ·
