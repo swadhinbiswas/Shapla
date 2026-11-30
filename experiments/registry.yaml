@@ -4,7 +4,7 @@ version: 1
 experiments:
   - id: R1
     registered: "2026-11-29"
-    title: "Flagship 1 — do costs survive?"
+    title: "Flagship 1: do costs survive?"
     hypothesis: "Cross-sectional 3-12 month momentum, 1-5 day reversal and volume signals produce positive net returns after Bangladesh trading frictions at a 15% daily participation cap."
     fingerprint: "3ac6368a0b141e9826b202fffa5fc744b8b67458b2463224f0a689bd58c52e40"
     primary_metric: "Deflated Sharpe probability > 0.95 with fees and slippage doubled"
@@ -13,7 +13,7 @@ experiments:
     trials: 1
   - id: R2
     registered: "2026-11-29"
-    title: "Flagship 2 — the August 2024 break"
+    title: "Flagship 2: the August 2024 break"
     hypothesis: "Return, volatility and signal efficacy differ between the pre-August-2024 and post-August-2024 samples, so pooled estimates misrepresent the current market."
     fingerprint: "52c3e73745e6f6b66cb424cb726eeeb0a40077d9d700032baf4270ef967fe07c"
     primary_metric: "Bootstrap 95% CI of the volatility and IC difference excludes zero"
@@ -22,7 +22,7 @@ experiments:
     trials: 1
   - id: R3
     registered: "2026-11-29"
-    title: "Flagship 3 — macro transmission"
+    title: "Flagship 3: macro transmission"
     hypothesis: "Remittance growth, CPI and policy-rate changes lead USD/BDT pressure and bank-sector equity returns with sign stability across regimes."
     fingerprint: "24c5dff22b1129689891f53d51f0b18348a6faabb72f5749c63c707e45a4f552"
     primary_metric: "Information Coefficient sign stable in at least two regimes"

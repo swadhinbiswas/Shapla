@@ -207,7 +207,7 @@ fn render_division_facts(frame: &mut Frame, area: Rect, state: &AppState) {
         let division = features(GeoLevel::Division)
             .get(state.geo_division_index)
             .map(|f| f.name.clone())
-            .unwrap_or_else(|| "—".into());
+            .unwrap_or_else(|| "n/a".into());
         let needle = division.to_ascii_lowercase();
         let top = state
             .data
@@ -289,7 +289,7 @@ fn render_division_facts(frame: &mut Frame, area: Rect, state: &AppState) {
     let name = divisions
         .get(state.geo_division_index)
         .cloned()
-        .unwrap_or_else(|| "—".into());
+        .unwrap_or_else(|| "n/a".into());
     let members: Vec<_> = state
         .data
         .districts
@@ -438,7 +438,7 @@ fn render_district_facts(frame: &mut Frame, area: Rect, state: &AppState) {
         )),
     ];
     let linked = if d.linked_tickers.is_empty() {
-        "—".to_string()
+        "n/a".to_string()
     } else {
         d.linked_tickers.join(", ")
     };

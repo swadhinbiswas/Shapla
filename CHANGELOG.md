@@ -5,7 +5,7 @@ with the data snapshot and rule regime that produced them.
 
 ## [Unreleased]
 
-## [0.1.0] — 2026-11-30
+## [0.1.0]: 2026-11-30
 
 ### Added
 

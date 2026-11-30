@@ -2,10 +2,10 @@
 
 Each report answers one pre-registered question. Hypotheses, parameters and
 SHA-256 seals live in `experiments/registry.yaml`; changing a hypothesis after
-registration invalidates its seal. A report may conclude "does not work" — that
+registration invalidates its seal. A report may conclude "does not work": that
 is an acceptable, valuable result.
 
-## Report 1 — Does anything survive costs?
+## Report 1: Does anything survive costs?
 
 **ID** `R1` · **Question** Do momentum, short-term reversal and volume signals
 remain profitable after Bangladesh trading frictions?
@@ -28,7 +28,7 @@ frictions at a 15% daily participation cap.
 **Decision rule** Apply all six gates in [METHODOLOGY.md](METHODOLOGY.md).
 Report per-regime and per-cost-multiplier tables, including failures.
 
-## Report 2 — Did August 2024 change the market?
+## Report 2: Did August 2024 change the market?
 
 **ID** `R2` · **Question** Are returns, volatility and signal efficacy different
 before and after August 2024?
@@ -48,7 +48,7 @@ misrepresent the current market.
 **Decision rule** Claim a break only if the bootstrap CI of the difference
 excludes zero and the sign is stable across at least two sub-periods.
 
-## Report 3 — Does macro move equities and the taka?
+## Report 3: Does macro move equities and the taka?
 
 **ID** `R3` · **Question** Do remittance, inflation and policy rates transmit to
 USD/BDT and bank-sector equities?

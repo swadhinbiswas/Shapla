@@ -1,4 +1,4 @@
-"""bdquant — Bangladesh quantitative research toolkit.
+"""bdquant: Bangladesh quantitative research toolkit.
 
 All computations are performed by the Rust engine in ``shapla-core`` and are
 shared with the Shapla terminal, so Python results and TUI results cannot

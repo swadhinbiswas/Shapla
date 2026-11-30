@@ -93,10 +93,10 @@ pub fn generate(indices: &[IndexQuote]) -> String {
 
     out.push_str("# Bangladesh market research report\n\n");
     out.push_str(&format!("Generated: {}\n\n", generated));
-    out.push_str("**Research only — not investment advice.** All figures are computed from the DSE public index-history endpoint. No synthetic data.\n\n");
+    out.push_str("**Research only: not investment advice.** All figures are computed from the DSE public index-history endpoint. No synthetic data.\n\n");
 
     let Some(dsex) = dsex else {
-        out.push_str("DSEX index history unavailable — no report generated.\n");
+        out.push_str("DSEX index history unavailable: no report generated.\n");
         return out;
     };
     let h = &dsex.history;
@@ -114,7 +114,7 @@ pub fn generate(indices: &[IndexQuote]) -> String {
     }
 
     let r = risk::returns(h);
-    out.push_str("## Descriptives — DSEX\n\n");
+    out.push_str("## Descriptives: DSEX\n\n");
     out.push_str("| Metric | Value |\n| --- | --- |\n");
     let total_return: f64 = r.iter().map(|x| 1.0 + x).product::<f64>() - 1.0;
     out.push_str(&format!("| Total return | {} |\n", pct(Some(total_return))));
@@ -150,8 +150,8 @@ pub fn generate(indices: &[IndexQuote]) -> String {
         moments.0, moments.1
     ));
 
-    out.push_str("## Report 1 — do simple signals survive costs?\n\n");
-    out.push_str("Hypotheses are **pre-registered** in `experiments/registry.yaml` with SHA-256 seals. Here they are tested at the *index level* only — cross-sectional stock signals require licensed per-stock history.\n\n");
+    out.push_str("## Report 1: do simple signals survive costs?\n\n");
+    out.push_str("Hypotheses are **pre-registered** in `experiments/registry.yaml` with SHA-256 seals. Here they are tested at the *index level* only: cross-sectional stock signals require licensed per-stock history.\n\n");
     out.push_str("**Caveat:** the daily windows overlap, so the reported t-statistics assume independence and are optimistic. The confidence interval instead bootstraps non-overlapping forward windows grouped into 20-pair blocks; a CI spanning zero means the signal is not distinguishable from noise under purged sampling.\n\n");
     out.push_str("| Signal | IC (Spearman) | Purged IC 95% CI | Observations | t-stat |\n| --- | --- | --- | --- | --- |\n");
     for (name, lookback, skip, horizon) in [
@@ -209,13 +209,13 @@ pub fn generate(indices: &[IndexQuote]) -> String {
         ));
     }
 
-    out.push_str("## Report 2 — the August 2024 break\n\n");
+    out.push_str("## Report 2: the August 2024 break\n\n");
     out.push_str(&format!(
         "**Not testable with this feed.** Public index history starts {}; the pre-August-2024 sample is not exposed by the endpoint. A licensed historical feed is required. No pooled or fabricated estimate is presented.\n\n",
         first,
     ));
 
-    out.push_str("## Report 3 — macro transmission\n\n");
+    out.push_str("## Report 3: macro transmission\n\n");
     out.push_str("Macro series (BB FX/rates/remittance, BBS CPI) are point-in-time gated in `shapla-data`. Monthly-to-daily alignment and publication-date discipline are specified in `docs/FLAGSHIP_REPORTS.md`; results await a longer aligned sample.\n\n");
 
     out.push_str("## Cross-index structure\n\n");
@@ -268,7 +268,7 @@ pub fn generate(indices: &[IndexQuote]) -> String {
     if passes {
         out.push_str("Preliminary evidence passes the Deflated Sharpe gate. This is still not a strategy: cross-sectional tests, capacity checks and independent reproduction are required.\n");
     } else {
-        out.push_str("**Does not pass.** The Deflated Sharpe gate is not met on one year of index data, and no cross-sectional stock data is available. This negative result is published deliberately — a positive claim would be indefensible.\n");
+        out.push_str("**Does not pass.** The Deflated Sharpe gate is not met on one year of index data, and no cross-sectional stock data is available. This negative result is published deliberately: a positive claim would be indefensible.\n");
     }
     out.push_str("\nRe-run with `cargo build --release && shapla-app --data-dir <dir>`, then press `R` and use `:report`.\n");
     out

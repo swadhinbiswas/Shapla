@@ -6,12 +6,12 @@ is the honest default.
 
 | Domain | Source | Status in v0.1 | Notes / caveat |
 | --- | --- | --- | --- |
-| Prices, indices, PSI, circuit hits | Dhaka Stock Exchange — dsebd.org | **Parser + fixtures built; disabled by default** | The new site exposes `dsebd.org/api/live/{snapshot,index-intraday,index-history}`, but `robots.txt` contains **`Disallow: /api`**. Do not enable until the exchange grants permission. See below. |
-| Prices, indices | Chittagong Stock Exchange — cse.com.bd | Mock only | Same caveats as DSE. |
-| Regulation, IPO approvals | BSEC — bsec.gov.bd | Mock only | Notices are public documents; still verify terms and rate limits. |
+| Prices, indices, PSI, circuit hits | Dhaka Stock Exchange: dsebd.org | **Parser + fixtures built; disabled by default** | The new site exposes `dsebd.org/api/live/{snapshot,index-intraday,index-history}`, but `robots.txt` contains **`Disallow: /api`**. Do not enable until the exchange grants permission. See below. |
+| Prices, indices | Chittagong Stock Exchange: cse.com.bd | Mock only | Same caveats as DSE. |
+| Regulation, IPO approvals | BSEC: bsec.gov.bd | Mock only | Notices are public documents; still verify terms and rate limits. |
 | Depository statistics | CDBL | Not implemented | Confirm public access and terms. |
-| FX, policy/call rates, T-bill auctions, reserves, remittance, banking stats | Bangladesh Bank — bb.org.bd | **FX parser + fixture built; disabled by default** | `robots.txt` is rejected by the site's WAF, so terms are unclear. The FX table at `/econdata/exchangerate` parses cleanly; other BB domains remain mocked. |
-| CPI, GDP, census, poverty | BBS — bbs.gov.bd | Mock only | Check publication calendar and download terms. |
+| FX, policy/call rates, T-bill auctions, reserves, remittance, banking stats | Bangladesh Bank: bb.org.bd | **FX parser + fixture built; disabled by default** | `robots.txt` is rejected by the site's WAF, so terms are unclear. The FX table at `/econdata/exchangerate` parses cleanly; other BB domains remain mocked. |
+| CPI, GDP, census, poverty | BBS: bbs.gov.bd | Mock only | Check publication calendar and download terms. |
 | Budget, debt, revenue, SROs | Ministry of Finance / ERD / NBR | Mock only | Gazette notices are public; SRO feeds may not be machine-friendly. |
 | Exports / imports | EPB / NBR customs | Mock only | Verify updated URLs and release schedule. |
 | FDI, economic zones | BIDA / BEZA / BEPZA | Mock only | Data is often PDF; parser needed. |
@@ -26,11 +26,11 @@ is the honest default.
 The old endpoints (`latest_share_price_all.php`, `dse_index.php`) return **410 Gone**.
 The current site is a Next.js app that reads from an undocumented JSON API:
 
-- `GET /api/live/snapshot` — market indices, totals, breadth, movers and a 629-row
+- `GET /api/live/snapshot`: market indices, totals, breadth, movers and a 629-row
   price table (`code, ltp, ycp, open, high, low, close, volume, value, trades,
   percent, category, board, sector, assetType`). `value` is in million BDT.
-- `GET /api/live/index-intraday?code=DSEX` — minute points `{t, value}`.
-- `GET /api/live/index-history?code=DSEX&range=1M` — valid ranges are `1W`, `1M`,
+- `GET /api/live/index-intraday?code=DSEX`: minute points `{t, value}`.
+- `GET /api/live/index-history?code=DSEX&range=1M`: valid ranges are `1W`, `1M`,
   `3M`, `1Y` (not `1D`, `6M`, `5Y`).
 
 **However**, `https://dsebd.org/robots.txt` currently says:
@@ -78,8 +78,8 @@ says `Disallow: /api`, so the provider remains opt-in.
 | --- | --- |
 | 3 indices (DSEX/DS30/DSES) with value/change/percent/prev | CASPI, CSE30 |
 | `totals`: trades, volume, turnover (million BDT), marketCap, tradeTime | realtime tick stream |
-| `breadth`: advanced/declined/unchanged/traded | — |
-| `session`: phase, tradingDay, opening/closing, sessionDate, next session | — |
+| `breadth`: advanced/declined/unchanged/traded | n/a |
+| `session`: phase, tradingDay, opening/closing, sessionDate, next session | n/a |
 | `movers`: 10 gainers + 10 losers with O/H/L/C/% | Level-2 order book, depth, circuit lock timer |
 | `topMovers` cp/ol, `dailyTotals` (10 days), `previousSession` | block trades, VWAP |
 | 629 price rows × 15 cols (code, ltp, ycp, O/H/L/C, volume, value, trades, %, category, board, sector, assetType) | sponsor/govt/institute/foreign holdings, NOCFPS, EPS, P/E, NAV, dividends, record dates, AGMs |
@@ -113,7 +113,7 @@ faked.
 
 - Currency BDT (৳); Indian lakh/crore grouping by default, toggle to millions/billions.
 - Timezone Asia/Dhaka (UTC+6); Sunday–Thursday session, about 10:00–14:30 BST.
-- Holiday list in `market.rs` is illustrative — verify against the exchange
+- Holiday list in `market.rs` is illustrative: verify against the exchange
   calendar before relying on OPEN/CLOSED status in production.
 - Green up / red down plus ▲/▼ glyphs; colourblind theme uses blue/orange.
 
@@ -136,7 +136,7 @@ adapter if you have a reachable endpoint.
 Weather is fetched by default for five cities (Dhaka, Chattogram, Sylhet,
 Khulna, Rajshahi) and drawn as temperature markers on the GEO map at their real
 lat/lon; the facts panel shows one current reading per city. Open-Meteo is free
-for **non-commercial use only** — set `SHAPLA_WEATHER=0` to disable it.
+for **non-commercial use only**: set `SHAPLA_WEATHER=0` to disable it.
 
 ## BB wage-earner remittance
 

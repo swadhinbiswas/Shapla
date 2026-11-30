@@ -233,18 +233,18 @@ fn render_peers(frame: &mut Frame, area: Rect, state: &AppState) {
                     "{:>8}",
                     p.gdp_growth
                         .map(|v| format!("{:.2}", v))
-                        .unwrap_or("—".into())
+                        .unwrap_or("n/a".into())
                 ),
                 Style::default().fg(t.text),
             ),
             Span::styled(
                 format!(
                     "{:>8}",
-                    p.cpi.map(|v| format!("{:.2}", v)).unwrap_or("—".into())
+                    p.cpi.map(|v| format!("{:.2}", v)).unwrap_or("n/a".into())
                 ),
                 Style::default().fg(t.text),
             ),
-            Span::styled("  —", Style::default().fg(t.muted)),
+            Span::styled("  n/a", Style::default().fg(t.muted)),
         ]));
     }
     if state.data.peers.is_empty() {

@@ -1,4 +1,4 @@
-# ADR 0003 — Squarified treemap and deterministic quant engine
+# ADR 0003: Squarified treemap and deterministic quant engine
 
 - Status: accepted
 - Context: sector heatmaps must encode turnover by area, and research metrics

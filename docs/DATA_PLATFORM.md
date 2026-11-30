@@ -8,7 +8,7 @@ Engineer role (8+ years, remote) typically asks for.
 
 | Responsibility | Where it lives |
 | --- | --- |
-| Build and maintain robust batch pipelines | `crates/shapla-etl` — bronze → silver → gold with checksums and lineage; `make etl` |
+| Build and maintain reliable batch pipelines | `crates/shapla-etl`: bronze → silver → gold with checksums and lineage; `make etl` |
 | Source and integrate diverse internal/external systems | 12 sources in bronze: DSE, Bangladesh Bank (FX, treasury, auction, remittance), World Bank, IMF, RSS, USGS, Open-Meteo |
 | Design data models and schemas for analytics | `shapla-core/src/models.rs` (typed `DataSet`, `IndexQuote`, `Quote`, `MacroSeries`, `District`), `bdq-data/v1` CSV schema, Parquet conversion script |
 | Orchestrate workflows, scheduling, monitoring | `orchestration/dags/shapla_daily.py` (Airflow DAG with retries, SLA, task dependencies) and `--once` headless pipeline |
@@ -20,8 +20,8 @@ Engineer role (8+ years, remote) typically asks for.
 
 | Asked for | Present |
 | --- | --- |
-| Python (FastAPI a plus) | `services/api/main.py` — FastAPI + Pydantic + OpenAPI, 5 passing tests |
-| Apache Airflow | `orchestration/dags/shapla_daily.py` — DAG with retries and dependencies |
+| Python (FastAPI a plus) | `services/api/main.py`: FastAPI + Pydantic + OpenAPI, 5 passing tests |
+| Apache Airflow | `orchestration/dags/shapla_daily.py`: DAG with retries and dependencies |
 | Kafka streaming | Not implemented. The ingestion boundary is trait-based (`DataProvider`), so a Kafka consumer can be added as another provider without touching pages or engines. Documented as the next step, not faked. |
 | PostgreSQL | Not the default. SQLite is used for the single-node cache; the API and ETL are written so a Postgres backend can replace it behind the same `Cache` trait. Terraform includes RDS as a placeholder. |
 | ClickHouse / OLAP | DuckDB is used as the local OLAP engine for Parquet conversion and ad-hoc SQL. |

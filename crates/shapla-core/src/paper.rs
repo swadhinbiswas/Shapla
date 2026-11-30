@@ -27,7 +27,7 @@ pub struct PaperSignal {
 pub struct PaperDay {
     /// Date the signal was generated and sealed (YYYY-MM-DD).
     pub date: String,
-    /// Exchange trade timestamp behind the signal — exposes delayed feeds.
+    /// Exchange trade timestamp behind the signal: exposes delayed feeds.
     #[serde(default)]
     pub data_as_of: String,
     /// UTC generation timestamp.

@@ -642,7 +642,7 @@ fn execute_command(
         "alert" => {
             if arg.is_empty() {
                 state.page = Page::Portfolio;
-                state.notify("Alerts — use: alert LABEL|index:DSEX > 5500");
+                state.notify("Alerts: use: alert LABEL|index:DSEX > 5500");
             } else {
                 match arg.split_once('|') {
                     Some((label, condition)) => match alerts::parse(condition) {
@@ -885,7 +885,7 @@ fn execute_command(
         },
         "ai" => {
             if !state.ai_enabled {
-                state.notify("AI summaries are off — build with --features ai and pass --ai");
+                state.notify("AI summaries are off: build with --features ai and pass --ai");
             } else if state.ai_busy {
                 state.notify("AI summary already in flight");
             } else {

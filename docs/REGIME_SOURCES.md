@@ -66,10 +66,10 @@ but is not accessible to ordinary retail investors, so the engine is long-only.
 
 ## Research policies (explicitly NOT regulator values)
 
-- `max_participation_pct: 15.0` — capacity assumption for order fills. The
+- `max_participation_pct: 15.0`: capacity assumption for order fills. The
   engine re-checks sensitivity under tighter caps.
-- `excluded_categories: ["Z"]` — liquidity/governance filter.
-- `short_allowed: false` — retail reality, not a statutory ban.
+- `excluded_categories: ["Z"]`: liquidity/governance filter.
+- `short_allowed: false`: retail reality, not a statutory ban.
 
 ## Primary URLs
 

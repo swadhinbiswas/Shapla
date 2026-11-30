@@ -2,7 +2,7 @@
 
 Generated: 2026-11-30T06:21:24Z
 
-**Research only — not investment advice.** All figures are computed from the DSE public index-history endpoint. No synthetic data.
+**Research only: not investment advice.** All figures are computed from the DSE public index-history endpoint. No synthetic data.
 
 ## Data provenance
 
@@ -10,7 +10,7 @@ Generated: 2026-11-30T06:21:24Z
 - Observations: 239 daily closes (30 Nov '25 to 29 Nov '26)
 - Available public range: 1M, 3M or 1Y only. Per-stock history and corporate actions require a licensed feed.
 
-## Descriptives — DSEX
+## Descriptives: DSEX
 
 | Metric | Value |
 | --- | --- |
@@ -23,9 +23,9 @@ Generated: 2026-11-30T06:21:24Z
 | Expected Shortfall 95% | 2.04% |
 | Skew / excess kurtosis | -0.246 / 4.478 |
 
-## Report 1 — do simple signals survive costs?
+## Report 1: do simple signals survive costs?
 
-Hypotheses are **pre-registered** in `experiments/registry.yaml` with SHA-256 seals. Here they are tested at the *index level* only — cross-sectional stock signals require licensed per-stock history.
+Hypotheses are **pre-registered** in `experiments/registry.yaml` with SHA-256 seals. Here they are tested at the *index level* only: cross-sectional stock signals require licensed per-stock history.
 
 **Caveat:** the daily windows overlap, so the reported t-statistics assume independence and are optimistic. The confidence interval instead bootstraps non-overlapping forward windows grouped into 20-pair blocks; a CI spanning zero means the signal is not distinguishable from noise under purged sampling.
 
@@ -41,11 +41,11 @@ Hypotheses are **pre-registered** in `experiments/registry.yaml` with SHA-256 se
 - Gross return: 11.68% · net after one round trip: 10.37%.
 - Cost drag: 131.4 basis points.
 
-## Report 2 — the August 2024 break
+## Report 2: the August 2024 break
 
 **Not testable with this feed.** Public index history starts 30 Nov '25; the pre-August-2024 sample is not exposed by the endpoint. A licensed historical feed is required. No pooled or fabricated estimate is presented.
 
-## Report 3 — macro transmission
+## Report 3: macro transmission
 
 Macro series (BB FX/rates/remittance, BBS CPI) are point-in-time gated in `shapla-data`. Monthly-to-daily alignment and publication-date discipline are specified in `docs/FLAGSHIP_REPORTS.md`; results await a longer aligned sample.
 
@@ -65,6 +65,6 @@ Macro series (BB FX/rates/remittance, BBS CPI) are point-in-time gated in `shapl
 
 ## Decision
 
-**Does not pass.** The Deflated Sharpe gate is not met on one year of index data, and no cross-sectional stock data is available. This negative result is published deliberately — a positive claim would be indefensible.
+**Does not pass.** The Deflated Sharpe gate is not met on one year of index data, and no cross-sectional stock data is available. This negative result is published deliberately: a positive claim would be indefensible.
 
 Re-run with `cargo build --release && shapla-app --data-dir <dir>`, then press `R` and use `:report`.

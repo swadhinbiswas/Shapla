@@ -1,4 +1,4 @@
-"""Shapla data service — FastAPI over the versioned dataset and Rust engine.
+"""Shapla data service: FastAPI over the versioned dataset and Rust engine.
 
 Reads pre-generated artifacts from SHAPLA_DATA_DIR (defaults to the
 repository's bdq-data/v1) and delegates computation to the shapla-quant binary.

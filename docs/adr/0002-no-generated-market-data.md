@@ -1,4 +1,4 @@
-# ADR 0002 — No user-facing generated market data
+# ADR 0002: No user-facing generated market data
 
 - Status: accepted
 - Context: an offline demo made the UI look complete but presented invented

@@ -78,7 +78,7 @@ pub fn generate(data: &DataSet, mode: NumberMode) -> String {
     out.push_str("## Today's calendar\n\n");
     for event in data.calendar.iter().take(5) {
         out.push_str(&format!(
-            "- {} {} — {}\n",
+            "- {} {}: {}\n",
             event.date, event.time, event.title
         ));
     }

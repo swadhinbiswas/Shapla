@@ -258,7 +258,7 @@ impl GeoLayer {
                 license: "CC BY-IGO (HDX)",
                 as_of: "2022",
                 ttl_minutes: 0,
-                note: "Static census — never expires",
+                note: "Static census: never expires",
             },
             GeoLayer::Remittance => LayerInfo {
                 key: 2,
@@ -268,7 +268,7 @@ impl GeoLayer {
                 license: "Open data",
                 as_of: "FY2025",
                 ttl_minutes: 1440,
-                note: "DERIVED — method stated; not officially published",
+                note: "DERIVED: method stated; not officially published",
             },
             GeoLayer::Literacy => LayerInfo {
                 key: 3,
@@ -278,7 +278,7 @@ impl GeoLayer {
                 license: "CC BY-IGO (HDX)",
                 as_of: "2022",
                 ttl_minutes: 0,
-                note: "Static census — never expires",
+                note: "Static census: never expires",
             },
             GeoLayer::Poverty => LayerInfo {
                 key: 4,
@@ -288,7 +288,7 @@ impl GeoLayer {
                 license: "CC BY-IGO",
                 as_of: "2022",
                 ttl_minutes: 0,
-                note: "Static — district values are small-area estimates",
+                note: "Static: district values are small-area estimates",
             },
             GeoLayer::Industrial => LayerInfo {
                 key: 5,
@@ -298,7 +298,7 @@ impl GeoLayer {
                 license: "Open data",
                 as_of: "2026",
                 ttl_minutes: 0,
-                note: "Curated seed — verify against BEPZA/BEZA",
+                note: "Curated seed: verify against BEPZA/BEZA",
             },
             GeoLayer::Ports => LayerInfo {
                 key: 6,
@@ -318,7 +318,7 @@ impl GeoLayer {
                 license: "Open data",
                 as_of: "2026",
                 ttl_minutes: 0,
-                note: "Curated seed — verify capacities",
+                note: "Curated seed: verify capacities",
             },
             GeoLayer::FloodRisk => LayerInfo {
                 key: 8,

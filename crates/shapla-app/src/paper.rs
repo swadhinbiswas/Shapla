@@ -27,7 +27,7 @@ pub fn load(path: &Path) -> Result<Vec<PaperDay>, String> {
         days.push(d);
     }
     if !verify_chain(&days) {
-        return Err("hash chain broken — ledger not modified".into());
+        return Err("hash chain broken: ledger not modified".into());
     }
     Ok(days)
 }
@@ -83,10 +83,7 @@ pub fn record(state: &AppState) -> Result<(PaperDay, usize), String> {
         .filter(|s| !s.is_empty())
         .unwrap_or_else(|| chrono::Utc::now().format("%Y-%m-%d").to_string());
     if days.iter().any(|d| d.date == date) {
-        return Err(format!(
-            "{} already recorded — one record per session",
-            date
-        ));
+        return Err(format!("{} already recorded: one record per session", date));
     }
     let regime = shapla_core::backtest::latest_regime()
         .map(|r| r.id.clone())

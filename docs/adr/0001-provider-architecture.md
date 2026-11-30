@@ -1,4 +1,4 @@
-# ADR 0001 — Provider traits and cached snapshots
+# ADR 0001: Provider traits and cached snapshots
 
 - Status: accepted
 - Context: public sources change layout often; exchange terms may change; the

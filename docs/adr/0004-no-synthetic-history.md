@@ -1,4 +1,4 @@
-# ADR 0004 — No synthetic historical candles in live data
+# ADR 0004: No synthetic historical candles in live data
 
 - Status: accepted
 - Context: the DSE provider previously injected generated OHLC candles for one

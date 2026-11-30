@@ -1,4 +1,4 @@
-//! Opt-in RSS news provider. Headlines only — no article bodies are stored.
+//! Opt-in RSS news provider. Headlines only: no article bodies are stored.
 //!
 //! Feeds below were verified reachable on 28 Nov 2026. Their `robots.txt`
 //! files do not disallow RSS; TBS requests a 10-second crawl delay, so the

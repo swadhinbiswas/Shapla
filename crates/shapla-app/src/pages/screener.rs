@@ -59,7 +59,7 @@ fn render_filters(frame: &mut Frame, area: Rect, state: &AppState) {
                 Style::default().fg(t.text),
             ),
         ]),
-        Line::from(Span::styled("—", Style::default().fg(t.border))),
+        Line::from(Span::styled("n/a", Style::default().fg(t.border))),
         Line::from(Span::styled(
             "j/k  move cursor",
             Style::default().fg(t.muted),
@@ -379,7 +379,7 @@ fn render_results(frame: &mut Frame, area: Rect, state: &AppState) {
 fn day_range(price: f64, low: f64, high: f64) -> String {
     const BARS: [char; 8] = ['▁', '▂', '▃', '▄', '▅', '▆', '▇', '█'];
     if !price.is_finite() || !low.is_finite() || !high.is_finite() || high <= low {
-        return "—".into();
+        return "n/a".into();
     }
     let pos = ((price - low) / (high - low)).clamp(0.0, 1.0);
     let bar = BARS[(pos * 7.0).round() as usize];

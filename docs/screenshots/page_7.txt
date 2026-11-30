@@ -1,4 +1,4 @@
- SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 02:37 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
 ┏ GEO · Bangladesh  Division ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Boundaries  HDX · real ─────────────────────────────────────────╮
 ┃       ⢀                                                                                   ┃│8 divisions · 64 districts · 507 upazilas · HDX CC BY-IGO        │
 ┃      ⠰⠛⠳⢶⣄⣀     ⢀⡀                                                                        ┃│Selected: Barishal                                               │
@@ -39,7 +39,7 @@
 ┃                                                                           ⠸⣿⣿⠃      ⠈     ┃│  9 [ ] Weather      live · stale                                │
 ┃                                                                            ⠈⠻⣿⡆           ┃│Active: 2 (choropleth) · BDT pc                                  │
 ┃                                                                              ⠈⢷⡄          ┃│Source: Bangladesh Bank (derived: division share of national remi│
-┃                                                                                ⠛⠄         ┃│License: Open data · DERIVED — method stated; not officially publ│
+┃                                                                                ⠛⠄         ┃│License: Open data · DERIVED: method stated; not officially publi│
 ┃  Layers: Population · Remittance pc   v level · Enter drill · hjkl select                 ┃│Boundary: Boundaries: HDX COD-AB Bangladesh (CC BY-IGO), simplifi│
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛╰─────────────────────────────────────────────────────────────────╯
  GEO │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme · S src · ?

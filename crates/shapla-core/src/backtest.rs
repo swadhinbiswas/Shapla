@@ -43,7 +43,7 @@ pub struct Regime {
     pub settlement_days: u32,
     /// Z-category contracts settle on T+3; all others on T+2.
     pub settlement_days_z: u32,
-    /// Research capacity assumption — NOT a regulator limit.
+    /// Research capacity assumption: NOT a regulator limit.
     pub max_participation_pct: f64,
     /// Retail short selling is unavailable in practice; policy, not a fee.
     pub short_allowed: bool,
@@ -533,7 +533,7 @@ mod tests {
         let sell = p.execute(&order(Side::Sell, 100.0, 1.0)).unwrap();
         assert_eq!(sell.reason, FillReason::Filled);
         assert!(p.cash > cash_before_sell);
-        // Sale proceeds are not yet settled — settled_cash must not change.
+        // Sale proceeds are not yet settled: settled_cash must not change.
         assert_eq!(p.settled_cash, settled_before_sell);
         p.settle("2026-12-01");
         assert_eq!(p.settled_cash, settled_before_sell);

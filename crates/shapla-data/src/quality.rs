@@ -1,6 +1,6 @@
 //! Automated data-quality checks. Every check is pure and unit-tested.
 //!
-//! A failed check never repairs the data — it flags it, so a backtest can be
+//! A failed check never repairs the data: it flags it, so a backtest can be
 //! discarded rather than quietly trained on impossible observations.
 
 use shapla_core::{backtest::Regime, Candle, Quote};

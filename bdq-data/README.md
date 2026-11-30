@@ -12,7 +12,7 @@ with the script below.
 | `index_prices.csv` | 717 | Daily closes for DSEX, DS30 and DSES (239 sessions each, 30 Nov 2025 → 30 Nov 2026), with the exchange's own date labels |
 | `snapshot_prices.csv` | 383 | Real cross-section: OHLC, previous close, change, volume, turnover, trade count, 52-week range |
 | `macro.csv` | 156 | Public macro series with period labels and source |
-| `manifest.json` | — | Version, schema, generation time, feed `as_of`, source list, per-file row counts, byte sizes and SHA-256 checksums |
+| `manifest.json` | n/a | Version, schema, generation time, feed `as_of`, source list, per-file row counts, byte sizes and SHA-256 checksums |
 
 ## Integrity
 
@@ -21,7 +21,7 @@ python3 bdq-data/verify.py
 ```
 
 The script re-hashes every file and compares it with `manifest.json`. A
-mismatch is a hard failure — the dataset must be regenerated, not patched.
+mismatch is a hard failure: the dataset must be regenerated, not patched.
 
 ## Parquet conversion
 

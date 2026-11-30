@@ -1,4 +1,4 @@
-//! Shapla Terminal — entry point.
+//! Shapla Terminal: entry point.
 //!
 //! The Elm Architecture: a single `AppState` mutated by key/message handlers,
 //! rendered purely by `view::render`. Network work lives in a tokio worker.
@@ -178,11 +178,11 @@ fn main() -> Result<()> {
     if use_dse {
         state.open_data = false;
         state.provider_name = "dse://live-json (opt-in)".into();
-        state.notify("DSE live JSON enabled — verify permission and delayed status");
+        state.notify("DSE live JSON enabled: verify permission and delayed status");
     } else if use_bb {
         state.open_data = false;
         state.provider_name = "bb://fx-table (opt-in)".into();
-        state.notify("BB FX enabled — other domains remain mocked");
+        state.notify("BB FX enabled: other domains remain mocked");
     }
     state.number_mode = match config.number_mode.as_deref() {
         Some("international") | Some("millions") => NumberMode::International,
@@ -243,7 +243,7 @@ fn main() -> Result<()> {
     #[cfg(feature = "licensed")]
     if cli.licensed {
         state.provider_name = "licensed://feed (operator supplied)".into();
-        state.notify("Licensed feed enabled — verify config [licensed] url");
+        state.notify("Licensed feed enabled: verify config [licensed] url");
     }
     #[cfg(all(
         feature = "dse-live",
@@ -264,7 +264,7 @@ fn main() -> Result<()> {
     if use_rss {
         state.open_data = false;
         state.provider_name = "rss://headlines (opt-in)".into();
-        state.notify("RSS headlines enabled — headlines only, opt-in");
+        state.notify("RSS headlines enabled: headlines only, opt-in");
     }
 
     let runtime = tokio::runtime::Builder::new_multi_thread()

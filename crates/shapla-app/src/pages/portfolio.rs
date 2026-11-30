@@ -160,8 +160,8 @@ fn render_holdings(frame: &mut Frame, area: Rect, state: &AppState) {
             if let Some(q) = state.data.instruments.iter().find(|q| &q.symbol == symbol) {
                 lines.push(Line::from(vec![
                     Span::styled(format!("{:<12}", q.symbol), Style::default().fg(t.gold)),
-                    Span::styled(format!("{:>8}", "—"), Style::default().fg(t.border)),
-                    Span::styled(format!("{:>9}", "—"), Style::default().fg(t.border)),
+                    Span::styled(format!("{:>8}", "n/a"), Style::default().fg(t.border)),
+                    Span::styled(format!("{:>9}", "n/a"), Style::default().fg(t.border)),
                     Span::styled(format!("{:>9.2}", q.price), Style::default().fg(t.text)),
                     Span::styled(
                         format!("{:>12}", "no position"),
@@ -175,7 +175,7 @@ fn render_holdings(frame: &mut Frame, area: Rect, state: &AppState) {
             }
         }
         lines.push(Line::from(Span::styled(
-            "Watchlist only — use :buy SYM QTY [PRICE] or --import positions.csv",
+            "Watchlist only: use :buy SYM QTY [PRICE] or --import positions.csv",
             Style::default().fg(t.warning),
         )));
         frame.render_widget(Paragraph::new(lines), inner);

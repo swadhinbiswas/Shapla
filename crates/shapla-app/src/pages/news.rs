@@ -183,7 +183,7 @@ fn render_bottom(frame: &mut Frame, area: Rect, state: &AppState) {
         ))],
         Some(summary) => {
             let mut lines = vec![Line::from(Span::styled(
-                "AI-generated — verify against sources.",
+                "AI-generated: verify against sources.",
                 Style::default().fg(t.warning),
             ))];
             lines.extend(

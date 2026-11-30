@@ -123,7 +123,7 @@ fn render_chart(frame: &mut Frame, area: Rect, state: &AppState) {
             let values: Vec<f64> = state.data.news.iter().rev().map(|n| n.sentiment).collect();
             draw::braille_line(frame.buffer_mut(), inner, &values, t.teal, t.muted);
             frame.render_widget(
-                Paragraph::new("Headline tone — candlesticks require an exchange feed")
+                Paragraph::new("Headline tone: candlesticks require an exchange feed")
                     .style(Style::default().fg(t.warning)),
                 Rect {
                     x: inner.x + 1,
@@ -225,7 +225,7 @@ fn render_fundamentals(frame: &mut Frame, area: Rect, state: &AppState) {
                 if q.trade_count > 0 {
                     q.trade_count.to_string()
                 } else {
-                    "—".into()
+                    "n/a".into()
                 },
             ),
             ("Turnover", shapla_core::format::compact_f(q.turnover)),
@@ -233,25 +233,25 @@ fn render_fundamentals(frame: &mut Frame, area: Rect, state: &AppState) {
             ("Category", q.category.clone()),
             (
                 "EPS",
-                q.eps.map(|v| format!("{:.2}", v)).unwrap_or("—".into()),
+                q.eps.map(|v| format!("{:.2}", v)).unwrap_or("n/a".into()),
             ),
             (
                 "NAV",
-                q.nav.map(|v| format!("{:.2}", v)).unwrap_or("—".into()),
+                q.nav.map(|v| format!("{:.2}", v)).unwrap_or("n/a".into()),
             ),
             (
                 "P/E",
-                q.pe.map(|v| format!("{:.2}", v)).unwrap_or("—".into()),
+                q.pe.map(|v| format!("{:.2}", v)).unwrap_or("n/a".into()),
             ),
             (
                 "P/B",
-                q.pb.map(|v| format!("{:.2}", v)).unwrap_or("—".into()),
+                q.pb.map(|v| format!("{:.2}", v)).unwrap_or("n/a".into()),
             ),
             (
                 "Yield",
                 q.yield_pct
                     .map(|v| format!("{:.2}%", v))
-                    .unwrap_or("—".into()),
+                    .unwrap_or("n/a".into()),
             ),
             (
                 if state.real_prices {
@@ -266,7 +266,7 @@ fn render_fundamentals(frame: &mut Frame, area: Rect, state: &AppState) {
                 if q.market_cap > 0.0 {
                     money(q.market_cap, state.number_mode)
                 } else {
-                    "—".into()
+                    "n/a".into()
                 },
             ),
         ];

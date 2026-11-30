@@ -1,4 +1,4 @@
- SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 02:37 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
 ┏ Event calendar  next 7 days ━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Morning brief  auto-generated ────────────────────────╮╭ Notes  Ctrl+N ────────────────────────────╮
 ┃12-06 AUCTION T-bill auction · 91/182/364d (BB)         ┃│NEXT SESSION 2026-11-29  pre 09:55 · open 10:00 · close││                                           │
 ┃12-13 AUCTION T-bill auction · 91/182/364d (BB)         ┃│PREV 2026-11-25  turnover 9.2K BDT · 234406 trades · 53││                                           │
@@ -17,11 +17,11 @@
 ┃                                                        ┃│                                                       ││                                           │
 ┃                                                        ┃│TODAY'S CALENDAR                                       ││                                           │
 ┃                                                        ┃│                                                       ││                                           │
-┃                                                        ┃│- 2026-12-06  — T-bill auction · 91/182/364d (BB)      ││                                           │
-┃                                                        ┃│- 2026-12-13  — T-bill auction · 91/182/364d (BB)      ││                                           │
-┃                                                        ┃│- 2026-12-20  — T-bill auction · 91/182/364d (BB)      ││                                           │
-┃                                                        ┃│- 2026-12-27  — T-bill auction · 91/182/364d (BB)      ││                                           │
-┃                                                        ┃│- 2026-12-01  — T-bill auction · 91/182/364d (BB)      ││                                           │
+┃                                                        ┃│- 2026-12-06 : T-bill auction · 91/182/364d (BB)       ││                                           │
+┃                                                        ┃│- 2026-12-13 : T-bill auction · 91/182/364d (BB)       ││                                           │
+┃                                                        ┃│- 2026-12-20 : T-bill auction · 91/182/364d (BB)       ││                                           │
+┃                                                        ┃│- 2026-12-27 : T-bill auction · 91/182/364d (BB)       ││                                           │
+┃                                                        ┃│- 2026-12-01 : T-bill auction · 91/182/364d (BB)       ││                                           │
 ┃                                                        ┃│                                                       ││                                           │
 ┃                                                        ┃│RISKS TO WATCH                                         ││                                           │
 ┃                                                        ┃│                                                       ││                                           │

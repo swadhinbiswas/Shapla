@@ -6,10 +6,10 @@ column (none in this first cut, but capacities and coordinates should be
 cross-checked against WRI/BPDB/BEPZA/BEZA before any figure is quoted).
 Coordinates are approximate plant/port/zone centroids.
 
-- `epz_sez.csv` — BEPZA export-processing zones and BEZA economic zones.
-- `ports.csv` — seaports (Chattogram, Mongla, Payra, Matarbari) and land
+- `epz_sez.csv`: BEPZA export-processing zones and BEZA economic zones.
+- `ports.csv`: seaports (Chattogram, Mongla, Payra, Matarbari) and land
   ports (BLPA).
-- `power_plants.csv` — major Bangladesh power plants by fuel and capacity
+- `power_plants.csv`: major Bangladesh power plants by fuel and capacity
   (BPDB/Power Cell; cross-check against WRI Global Power Plant Database).
 
 Population, literacy, poverty and remittance per capita come from the embedded

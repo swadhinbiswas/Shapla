@@ -1,9 +1,9 @@
- SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 02:37 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
  GP  GP     225.90  ▲ 0.22%   Telecom · A · ৳0.00
 
 
 ┏ GP · 1D · 1D  candles ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ Headline tone — candlesticks require an exchange feed                     ⢀⢇                                                                     ⡸⡀         ⡸┃
+┃ Headline tone: candlesticks require an exchange feed                      ⢀⢇                                                                     ⡸⡀         ⡸┃
 ┃                                                                           ⡸⠸⡀                                                                   ⢀⠇⢇        ⢀⠇┃
 ┃                                                                           ⡇ ⡇                                                                   ⢸ ⢸        ⢸ ┃
 ┃                                                                          ⢸  ⢸                                                                   ⡇  ⡇       ⡇ ┃
@@ -37,9 +37,9 @@
 │Turnover  13.57M                              ││                                                    ││─ peers                                                 │
 │Sector    Telecom                             ││                                                    ││BSCPLC        139.30 ▼ 1.69%                            │
 │Category  A                                   ││                                                    ││ROBI           30.00 ▲ 0.33%                            │
-│EPS       —                                   ││                                                    ││                                                        │
-│NAV       —                                   ││                                                    ││                                                        │
-│P/E       —                                   ││                                                    ││                                                        │
-│P/B       —                                   ││                                                    ││                                                        │
+│EPS       n/a                                 ││                                                    ││                                                        │
+│NAV       n/a                                 ││                                                    ││                                                        │
+│P/E       n/a                                 ││                                                    ││                                                        │
+│P/B       n/a                                 ││                                                    ││                                                        │
 ╰──────────────────────────────────────────────╯╰────────────────────────────────────────────────────╯╰────────────────────────────────────────────────────────╯
  Stock │ 1-0 pages · A analysis · Q quant · R research · Tab focus · hjkl move · Enter open · / find · : cmd · e export · [ ] tf · r refresh · t theme · S src ·

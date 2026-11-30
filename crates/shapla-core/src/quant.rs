@@ -11,9 +11,9 @@ pub struct Microstructure {
     pub participation_pct: Option<f64>,
     /// Turnover / market cap, in basis points.
     pub turnover_velocity_bps: Option<f64>,
-    /// Turnover / trade count — average ticket size in BDT.
+    /// Turnover / trade count: average ticket size in BDT.
     pub avg_trade_bdt: Option<f64>,
-    /// Turnover / volume — volume-weighted price proxy.
+    /// Turnover / volume: volume-weighted price proxy.
     pub vwap_proxy: Option<f64>,
     /// Advances / (advances + declines).
     pub breadth_ratio: Option<f64>,

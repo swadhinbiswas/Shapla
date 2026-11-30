@@ -1,4 +1,4 @@
-# Bangladesh market rule regimes — VERIFIED values with dated entries.
+# Bangladesh market rule regimes: VERIFIED values with dated entries.
 # Last verified: 2026-11-29. Sources are listed below with primary URLs.
 # Never overwrite a historical entry: add a new dated regime instead.
 #
@@ -15,34 +15,34 @@ disclaimer: >-
 
 sources:
   - id: SRC-CIRCUIT-2021
-    title: "BSEC Order BSEC/Surveillance/2020-975/219, 17 June 2021 — tiered circuit limits"
+    title: "BSEC Order BSEC/Surveillance/2020-975/219, 17 June 2021: tiered circuit limits"
     url: "https://regalert.today/document/order-on-share-price-movement-limits-for-dhaka-and-chittagong-stock-exchanges-db760ed8-86e4-499d-a7b4-5f4e615ed2c7"
   - id: SRC-CIRCUIT-2024-04
-    title: "BSEC Order 359, 24 April 2024 — lower circuit reduced to 3% from 25 April"
+    title: "BSEC Order 359, 24 April 2024: lower circuit reduced to 3% from 25 April"
     url: "https://regalert.today/document/directive-regarding-lower-limit-circuit-breaker-1f07e4e0-1ae9-4163-8fe3-301d0986ec5f"
   - id: SRC-CIRCUIT-2024-08
-    title: "Daily Star, 28 August 2024 — BSEC restores 2021 tiered limits"
+    title: "Daily Star, 28 August 2024: BSEC restores 2021 tiered limits"
     url: "https://www.thedailystar.net/business/news/bsec-resets-stock-circuit-breakers-lower-limit-10-3689196"
   - id: SRC-CIRCUIT-2026
-    title: "BSEC Order 579, 1 July 2026 — exchanges set market control parameters; existing limits retained"
+    title: "BSEC Order 579, 1 July 2026: exchanges set market control parameters; existing limits retained"
     url: "https://www.tbsnews.net/economy/stocks/bsec-restores-bourses-authority-set-circuit-breakers-trading-rules-1477436"
   - id: SRC-SETTLEMENT
-    title: "DSE Clearing & Settlement / FAQ — A,B,G,N = T+2; Z = T+3; category definitions"
+    title: "DSE Clearing & Settlement / FAQ: A,B,G,N = T+2; Z = T+3; category definitions"
     url: "https://www.dse.com.bd/about/clearing-settlement"
   - id: SRC-TAX-0137
-    title: "Income Tax Act 2023 s.137 — 0.03% exchange collection (0.05% from FY2025-26 via Act 89 of 2026 s.85)"
+    title: "Income Tax Act 2023 s.137: 0.03% exchange collection (0.05% from FY2025-26 via Act 89 of 2026 s.85)"
     url: "https://bdlaws.minlaw.gov.bd/act-1429/section-51967.html"
   - id: SRC-CNS-RATES
-    title: "DSE Clearing & Settlement schedule — tax 0.05%, commission 0.025%, IPF 0.0001%"
+    title: "DSE Clearing & Settlement schedule: tax 0.05%, commission 0.025%, IPF 0.0001%"
     url: "http://cns.bangladeshstockmarket.com/cnsweb/App_Data/Files/C&S%20Rates.pdf"
   - id: SRC-CDBL-FEES
-    title: "CDBL Bye Laws Annexure A — transaction fee Tk 0.00015 (0.015%), minimum Tk 5"
+    title: "CDBL Bye Laws Annexure A: transaction fee Tk 0.00015 (0.015%), minimum Tk 5"
     url: "https://www.cdbl.bd/pdf/Bye_Laws.pdf"
   - id: SRC-BROKERAGE
-    title: "Member broker schedules — standard retail brokerage 0.50% both sides (0.25-0.50% negotiable)"
+    title: "Member broker schedules: standard retail brokerage 0.50% both sides (0.25-0.50% negotiable)"
     url: "https://www.mikasecurities.net/pricing/"
   - id: SRC-CGT
-    title: "NBR SRO 383-Law/Income-tax-52/2024, 4 Nov 2024 — 15% on listed gains above Tk 50 lakh; Finance Ordinance 2025 s.135"
+    title: "NBR SRO 383-Law/Income-tax-52/2024, 4 Nov 2024: 15% on listed gains above Tk 50 lakh; Finance Ordinance 2025 s.135"
     url: "https://www.tbsnews.net/economy/stocks/tax-rate-capital-gains-over-tk50-lakh-now-15-irrespective-time-frame-984036"
   - id: SRC-SHORT
     title: "DSE Short-Sale Regulations 2006 exist; retail short selling is not available in practice"

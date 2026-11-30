@@ -302,14 +302,14 @@ fn render_overlays(frame: &mut Frame, state: &AppState) {
                 .iter()
                 .find(|q| &q.symbol == left)
                 .map(pick)
-                .unwrap_or_else(|| "—".into());
+                .unwrap_or_else(|| "n/a".into());
             let b = state
                 .data
                 .instruments
                 .iter()
                 .find(|q| &q.symbol == right)
                 .map(pick)
-                .unwrap_or_else(|| "—".into());
+                .unwrap_or_else(|| "n/a".into());
             lines.push(Line::from(vec![
                 Span::styled(format!("{:<12}", label), Style::default().fg(theme.muted)),
                 Span::styled(

@@ -113,7 +113,7 @@ impl DataProvider for OpenDataProvider {
                 name: (*name).into(),
                 gdp_growth: gdp_latest.get(*code).copied(),
                 cpi: cpi_latest.get(*code).copied(),
-                fx: "—".into(),
+                fx: "n/a".into(),
             })
             .collect();
             let years: Vec<String> = gdp

@@ -1,4 +1,4 @@
-//! Research page — backtest engine, risk lab, validation and pre-registration.
+//! Research page: backtest engine, risk lab, validation and pre-registration.
 //!
 //! Nothing here presents synthetic market data as research. Historical metrics
 //! are computed only from the exchange index-history feed when it is present.
@@ -59,7 +59,7 @@ fn render_engine(frame: &mut Frame, area: Rect, state: &AppState) {
             backtest::verified_on_label()
         )
     } else {
-        "UNVERIFIED — do not publish results".to_string()
+        "UNVERIFIED: do not publish results".to_string()
     };
     let mut lines = vec![Line::from(Span::styled(
         badge,
@@ -125,9 +125,9 @@ fn render_selftest(frame: &mut Frame, area: Rect, state: &AppState) {
     let lines = vec![
         Line::from(Span::styled(
             if check.passed {
-                "PASS — engine matches arithmetic"
+                "PASS: engine matches arithmetic"
             } else {
-                "FAIL — engine mismatch"
+                "FAIL: engine mismatch"
             },
             Style::default().fg(color).add_modifier(Modifier::BOLD),
         )),
@@ -143,7 +143,7 @@ fn render_selftest(frame: &mut Frame, area: Rect, state: &AppState) {
             t.text,
         ),
         Line::from(Span::styled(
-            "Synthetic fixture — NOT market data.",
+            "Synthetic fixture: NOT market data.",
             Style::default().fg(t.muted),
         )),
     ];
@@ -211,7 +211,7 @@ fn render_risk(frame: &mut Frame, area: Rect, state: &AppState) {
     ];
     lines.push(Line::from(Span::styled(
         if r.len() < 60 {
-            "Short sample — interpret cautiously. Benchmark: DSEX, no costs."
+            "Short sample: interpret cautiously. Benchmark: DSEX, no costs."
         } else {
             "Benchmark: DSEX · no cost assumptions applied here."
         },
@@ -292,7 +292,7 @@ fn render_validation(frame: &mut Frame, area: Rect, state: &AppState) {
             Style::default().fg(t.warning),
         )),
         Line::from(Span::styled(
-            "Real DSEX history — :report writes the full Markdown study.",
+            "Real DSEX history: :report writes the full Markdown study.",
             Style::default().fg(t.teal),
         )),
     ];
@@ -356,7 +356,7 @@ fn render_registry(frame: &mut Frame, area: Rect, state: &AppState) {
         Style::default().fg(if intact { t.teal } else { t.warning }),
     )));
     lines.push(Line::from(Span::styled(
-        "Failed experiments will be published — negative results are evidence.",
+        "Failed experiments will be published: negative results are evidence.",
         Style::default().fg(t.muted),
     )));
     frame.render_widget(Paragraph::new(lines), inner);

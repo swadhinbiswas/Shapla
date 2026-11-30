@@ -15,13 +15,13 @@ network I/O.
  worker ── Msg::Data ──────┘
 ```
 
-- **Model** — `AppState` in `crates/shapla-app/src/model.rs`. Pages, focus,
+- **Model**: `AppState` in `crates/shapla-app/src/model.rs`. Pages, focus,
   selections, filters, notes, alerts, theme and the immutable `DataSet`.
-- **Msg** — `Msg::Data(Box<DataSet>)` and `Msg::Refresh` on two tokio mpsc
+- **Msg**: `Msg::Data(Box<DataSet>)` and `Msg::Refresh` on two tokio mpsc
   channels (worker→UI and UI→worker).
-- **update** — `crates/shapla-app/src/update.rs`: key dispatch, command palette,
+- **update**: `crates/shapla-app/src/update.rs`: key dispatch, command palette,
   search, drill-down, note editing, data application.
-- **view** — `crates/shapla-app/src/view.rs` + `pages/*`: header, page dispatch,
+- **view**: `crates/shapla-app/src/view.rs` + `pages/*`: header, page dispatch,
   status bar and overlays. No mutation.
 
 ## Workers and providers
@@ -38,17 +38,17 @@ pub trait DataProvider {
 }
 ```
 
-- `OpenDataProvider` (default) — real RSS headlines + World Bank macro; no
+- `OpenDataProvider` (default): real RSS headlines + World Bank macro; no
   permission needed. Everything else is empty with an explicit health note.
-- `MockProvider` — test fixtures only, never used by the shipped binary.
-- `LiveProvider` (feature `live`) — overlays World Bank GDP and RSS headlines on
+- `MockProvider`: test fixtures only, never used by the shipped binary.
+- `LiveProvider` (feature `live`): overlays World Bank GDP and RSS headlines on
   the mock snapshot; failures silently fall back to mock values.
-- `DseJsonProvider` (feature `dse-live`, flag `--dse-live`) — parses the DSE
+- `DseJsonProvider` (feature `dse-live`, flag `--dse-live`): parses the DSE
   site's live JSON into real indices/instruments; every other domain stays mocked.
   Disabled by default because DSE's `robots.txt` disallows `/api`. The parser is
   tested against saved fixtures in `tests/fixtures/`, so no network is needed to
   verify it. `DataSet.live_prices` makes the UI label indicative values honestly.
-- `BbProvider` (feature `bb-live`, flag `--bb-live`) — parses BB's USD/BDT and
+- `BbProvider` (feature `bb-live`, flag `--bb-live`): parses BB's USD/BDT and
   cross-rate tables into real FX rates; all other domains stay mocked. Gated
   because BB's `robots.txt` could not be retrieved.
 
@@ -70,13 +70,13 @@ freshness dot (green/amber/red).
 
 Everything is rasterised directly into the ratatui `Buffer`:
 
-- **braille line chart** — Bresenham in a 2×4 subpixel grid per cell.
-- **candlestick** — half-block/vertical-line bodies with a volume strip.
-- **treemap** — recursive weight split along the longer axis; colour = change,
+- **braille line chart**: Bresenham in a 2×4 subpixel grid per cell.
+- **candlestick**: half-block/vertical-line bodies with a volume strip.
+- **treemap**: recursive weight split along the longer axis; colour = change,
   area = turnover.
-- **district map** — point-in-polygon over simplified district hexagons in the
+- **district map**: point-in-polygon over simplified district hexagons in the
   same braille subpixel grid, coloured by a teal→gold→red ramp.
-- **panels** — rounded borders, thick border for focus, double border for modals.
+- **panels**: rounded borders, thick border for focus, double border for modals.
 
 Themes are TOML files embedded with `include_str!` and hot-swapped with `t`.
 
@@ -147,7 +147,7 @@ and the facts panel shows the selected division's real derived signals.
 - `analytics.rs` provides free-float, float-turnover, smart-money score, exit
   liquidity and net breakeven (brokerage + CDBL/exchange + AIT), ERP and regime
   classification. Missing feed inputs are `Option::None` and render as
-  "unavailable" — no synthetic fundamentals.
+  "unavailable": no synthetic fundamentals.
 - `:calc` / `:compare` open modal overlays; `:stress` applies explicit,
   auditable sector factors to real holdings, labelled as a scenario.
 - `e` exports the current page through `export::kind_for_page` (brief, CSV,
@@ -240,21 +240,21 @@ URL now reports an explicit error instead of silently falling back.
 
 `shapla-core` now contains a full research stack alongside the live terminal:
 
-- `backtest.rs` — dated, verified rule regimes from `config/regimes.yaml` with source IDs (see `REGIME_SOURCES.md`): tiered price-limit circuits, the temporary 3% lower band of 2024, brokerage/exchange/CDBL/IPF/AIT costs, capital-gains tax, commissions,
+- `backtest.rs`: dated, verified rule regimes from `config/regimes.yaml` with source IDs (see `REGIME_SOURCES.md`): tiered price-limit circuits, the temporary 3% lower band of 2024, brokerage/exchange/CDBL/IPF/AIT costs, capital-gains tax, commissions,
   AIT/CDBL fees, circuit-limit rejection, participation caps, linear price
   impact, long-only/T+2 settlement, category exclusion and a fill-reason log.
   `engine_self_test()` checks the engine against hand arithmetic.
-- `risk.rs` — returns, Sharpe, Sortino, max drawdown with duration, historical
+- `risk.rs`: returns, Sharpe, Sortino, max drawdown with duration, historical
   VaR/ES, beta/correlation, higher moments, normal CDF/inverse and the Deflated
   Sharpe Ratio.
-- `validation.rs` — walk-forward folds with an embargo, deterministic bootstrap
+- `validation.rs`: walk-forward folds with an embargo, deterministic bootstrap
   confidence intervals and fee-sensitivity curves.
-- `signals.rs` — momentum, short-term reversal, low volatility, rank-based
+- `signals.rs`: momentum, short-term reversal, low volatility, rank-based
   Information Coefficient and cross-sectional z-scores.
-- `shapla-data/src/quality.rs` — pure checks for impossible prices, volumes,
+- `shapla-data/src/quality.rs`: pure checks for impossible prices, volumes,
   ranges, circuit violations and malformed candle sequences; surfaced on the
   Sources & Health page.
-- `research.rs` — loads SHA-256-sealed pre-registrations from
+- `research.rs`: loads SHA-256-sealed pre-registrations from
   `experiments/registry.yaml` and detects post-registration edits.
 
 The `R` page renders the engine regime, the self-check, a risk lab driven only

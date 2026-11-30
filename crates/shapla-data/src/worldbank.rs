@@ -134,7 +134,7 @@ impl DataProvider for WorldBankProvider {
                 name: (*name).to_string(),
                 gdp_growth: gdp_latest.get(*code).copied(),
                 cpi: cpi_latest.get(*code).copied(),
-                fx: "—".into(),
+                fx: "n/a".into(),
             })
             .collect();
 
@@ -212,7 +212,7 @@ impl DataProvider for WorldBankProvider {
             }
         }
 
-        // IMF DataMapper (open, no key) — four additional macro series.
+        // IMF DataMapper (open, no key): four additional macro series.
         const IMF: [(&str, &str, &str); 4] = [
             ("NGDP_RPCH", "IMF GDP growth", "%"),
             ("PCPIPCH", "IMF CPI inflation", "%"),

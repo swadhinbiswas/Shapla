@@ -45,9 +45,9 @@ hypothesis and flags edits.
 
 ## Configuration is data, not code
 
-- `config/regimes.yaml` — dated, verified market rules with source IDs ([REGIME_SOURCES.md](REGIME_SOURCES.md)).
-- `experiments/registry.yaml` — sealed, dated hypotheses and trial counts.
-- `assets/themes/` — presentation only.
+- `config/regimes.yaml`: dated, verified market rules with source IDs ([REGIME_SOURCES.md](REGIME_SOURCES.md)).
+- `experiments/registry.yaml`: sealed, dated hypotheses and trial counts.
+- `assets/themes/`: presentation only.
 
 Changing a fee or a rule means adding a new dated regime, never editing code or
 overwriting an old entry.

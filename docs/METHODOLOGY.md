@@ -89,12 +89,12 @@ unit-test fixture and is never presented as market data.
 
 ## Signals (hypotheses, not promises)
 
-- **Momentum** — return from `t-lookback` to `t-skip` (recent month skipped).
-- **Short-term reversal** — negative mean return of the last 1–5 sessions.
-- **Low volatility** — inverse of 60-day annualised volatility.
-- **Information Coefficient** — Spearman rank correlation between a signal and
+- **Momentum**: return from `t-lookback` to `t-skip` (recent month skipped).
+- **Short-term reversal**: negative mean return of the last 1–5 sessions.
+- **Low volatility**: inverse of 60-day annualised volatility.
+- **Information Coefficient**: Spearman rank correlation between a signal and
   forward returns, with average ranks for ties.
-- **Cross-sectional z-scores** — population-standardised signal values.
+- **Cross-sectional z-scores**: population-standardised signal values.
 
 ## Portfolio construction
 
@@ -122,4 +122,4 @@ Honest negative results are published, not hidden.
 exchange `as_of` timestamp behind it, the active regime, top-decile signals and
 a SHA-256 seal that also references the previous record's seal. `paper::load`
 refuses to append when the chain is broken or the date already exists. This is
-a research record — no live orders are placed.
+a research record: no live orders are placed.

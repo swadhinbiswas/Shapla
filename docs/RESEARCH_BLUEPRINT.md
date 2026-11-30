@@ -1,4 +1,4 @@
-# BD Quant — research blueprint
+# BD Quant: research blueprint
 
 > Educational and research tooling only. Not investment advice. Past
 > performance does not guarantee future results. Full capital loss is possible.
@@ -44,9 +44,9 @@ before August 2024. Shapla instead:
 - T+2: proceeds are unavailable for buying until the settlement date.
 
 > **Verified.** Every value in `config/regimes.yaml` is sourced from BSEC/DSE/
-> CDBL/NBR notices and dated — see [REGIME_SOURCES.md](REGIME_SOURCES.md).
+> CDBL/NBR notices and dated: see [REGIME_SOURCES.md](REGIME_SOURCES.md).
 > Research policies (15% participation cap, Z exclusion, long-only) are labelled
-> as such and are not regulator values. Never overwrite history — add a new
+> as such and are not regulator values. Never overwrite history: add a new
 > dated regime when a rule changes.
 
 ## ETL implementation
@@ -56,11 +56,11 @@ and lineage. See [ETL_PIPELINE.md](ETL_PIPELINE.md). It is offline-reproducible
 from committed fixtures and has an opt-in live mode. BB, World Bank, IMF and RSS
 payloads currently stop at bronze; only DSE data is typed into silver tables.
 
-- **Bronze** — raw provider responses, timestamped, never rewritten. The SQLite
+- **Bronze**: raw provider responses, timestamped, never rewritten. The SQLite
   cache and dated snapshots serve this role.
-- **Silver** — typed `DataSet` fields, corporate-action adjustment and trading
+- **Silver**: typed `DataSet` fields, corporate-action adjustment and trading
   calendar alignment (adjustment requires a licensed feed).
-- **Gold** — factor tables and backtest-ready series produced by `signals.rs`,
+- **Gold**: factor tables and backtest-ready series produced by `signals.rs`,
   `quant.rs` and `validation.rs`.
 
 **Quality gates.** `shapla-data/src/quality.rs` flags non-positive prices,
@@ -71,7 +71,7 @@ discarded. The Sources page shows the live check result.
 
 **Point-in-time rule.** Macro releases and filings must carry their publication
 date; a value cannot enter a backtest before that date. Signal generated at
-close `t` executes at `t+1` — using the same close for both is look-ahead bias.
+close `t` executes at `t+1`: using the same close for both is look-ahead bias.
 
 ## Deliverables
 
@@ -79,7 +79,7 @@ close `t` executes at `t+1` — using the same close for both is look-ahead bias
 | --- | --- | --- |
 | 1 | `bdq-data` adjusted Parquet dataset | Schema and cleaning rules specified; generation blocked on licensed history/corporate actions. DuckDB-ready CSV export available via `:export`. |
 | 2 | `bdquant` Python library | Built and tested: `bdquant/` with a JSON Rust engine (`crates/shapla-quant`) exposing risk, validation, signals, backtest, report and ledger APIs. Eight end-to-end tests run in `make check`. |
-| 3 | Three flagship reports | Report 1 generated from **239 real DSEX/DS30/DSES daily closes** via `:report` and published at [reports/2026-11-30_index_research.md](reports/2026-11-30_index_research.md). Result: **negative** — DSR gate not met; purged IC CIs included. Reports 2 and 3 need licensed pre-2024 history. |
+| 3 | Three flagship reports | Report 1 generated from **239 real DSEX/DS30/DSES daily closes** via `:report` and published at [reports/2026-11-30_index_research.md](reports/2026-11-30_index_research.md). Result: **negative**: DSR gate not met; purged IC CIs included. Reports 2 and 3 need licensed pre-2024 history. |
 | 4 | Live dashboard | The `R` research page exposes engine state, self-check, risk lab, validation, registry and paper-ledger status; `:site` writes a self-contained static HTML dashboard (GitHub Pages ready) at `site/index.html`. |
 | 5 | Public paper-trading record | Implemented: `:paper` seals a dated, hash-chained daily signal ledger under `<data-dir>/paper/ledger.jsonl` with data-as-of provenance. One record per session; tampering breaks the chain. |
 | 6 | Technical paper | Working Paper No. 1 published at [paper/2026-11-30_bangladesh_index_signals.md](paper/2026-11-30_bangladesh_index_signals.md) from the real generated report. |

@@ -1,4 +1,4 @@
-# ADR 0005 — Pre-registered experiments and Deflated Sharpe
+# ADR 0005: Pre-registered experiments and Deflated Sharpe
 
 - Status: accepted
 - Context: testing many variants on the same data produces impressive but

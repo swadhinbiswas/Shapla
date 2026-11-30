@@ -1,4 +1,4 @@
- SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 02:37 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
 ┏ Market microstructure  DSE derived ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Breadth impulse  10d McClellan-style ────────────────────────────────────────╮
 ┃Participation       60.89%                                                    ┃│                                          ⡠⡦⣀                                 │
 ┃Turnover velocity   10.55 bps                                                 ┃│                ⢠⡖⠤⢄⣀                   ⡠⠊ ⡇ ⠑⢄                               │

@@ -4,7 +4,7 @@ Every field consumed by Shapla, where it comes from and where it is displayed.
 Fields marked *unused* are present in the feed but intentionally not rendered
 because they duplicate another field or have no decision value.
 
-## DSE live snapshot — `GET /api/live/snapshot`
+## DSE live snapshot: `GET /api/live/snapshot`
 
 | Feed path | Meaning | `DataSet` field | UI |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ because they duplicate another field or have no decision value.
 | `market.indices[].value` | index level | `indices[].value` | header, Command Center |
 | `market.indices[].key` | index code | `indices[].symbol` | header ticker strip |
 | `market.indices[].change` / `.percent` | absolute / % change | `indices[].change_pct` | header, Markets |
-| `market.indices[].prev` | previous close | *unused* (percent already provided) | — |
+| `market.indices[].prev` | previous close | *unused* (percent already provided) | n/a |
 | `market.totals.trades` | session trade count | `total_trades` | Quant microstructure, avg ticket |
 | `market.totals.volume` | session share volume | `total_volume` | Quant VWAP proxy |
 | `market.totals.turnover` | turnover, million BDT | `indices[].turnover` (×1e6) | turnover, velocity, liquidity |
@@ -65,6 +65,6 @@ All formulas use only fields above; unavailable inputs return `None`.
 Level-2 depth, per-stock EPS/NAV/P/E, dividends and corporate actions, official
 district-level statistics, and per-stock daily history. These are filled only
 by the `--licensed` adapter (`docs/LICENSED_FEED.md`). `DataSet::candles` is
-never synthesised — it stays empty until a real history feed supplies it
+never synthesised: it stays empty until a real history feed supplies it
 (ADR 0004). The `R` page computes risk metrics only from the real DSEX index
 history feed when present.

@@ -1,4 +1,4 @@
-# ADR 0006 — Do not copy unlicensed third-party datasets
+# ADR 0006: Do not copy unlicensed third-party datasets
 
 - Status: accepted
 - Context: public GitHub repositories contain long DSE histories and forward

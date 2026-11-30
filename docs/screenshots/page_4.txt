@@ -1,11 +1,11 @@
- SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 02:37 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
 ┏ Filters  s sort · f filter ┓╭ Results  383 matches ──────────────────────────────────────────────────────────────────────────────────────────────────────────╮
 ┃Sector      All             ┃│TICKER            PRICE     CHG%   TURNOVER    VOLUME    P/E  YIELD DAY RANGE SECTOR                                            │
 ┃Category    All             ┃│TUNGHAI            5.70  ▲ 9.62%     17.66M     3.19M    N/A    N/A    █ 100% Textile                                           │
 ┃P/E min/max 0 – 100         ┃│ICBAMCL2ND        13.90  ▲ 9.45%     72.01M     5.26M    N/A    N/A    █ 100% MutFund                                           │
 ┃Yield min   0.0%            ┃│ICBEPMF1S1         5.80  ▲ 9.43%      5.13M    914.1K    N/A    N/A    █ 100% MutFund                                           │
 ┃Sort        col 2 ↓         ┃│BEXIMCO           26.20  ▲ 9.17%    485.57M    19.13M    N/A    N/A    ▇  92% Misc                                              │
-┃—                           ┃│RENWICKJA        819.40  ▲ 7.49%     11.63M     14.2K    N/A    N/A    █ 100% Engineering                                       │
+┃n/a                         ┃│RENWICKJA        819.40  ▲ 7.49%     11.63M     14.2K    N/A    N/A    █ 100% Engineering                                       │
 ┃j/k  move cursor            ┃│MALEKSPIN         63.60  ▲ 6.35%    334.13M     5.40M    N/A    N/A    ▇  92% Textile                                           │
 ┃s    toggle sort            ┃│TITASGAS          23.50  ▲ 6.33%     69.91M     3.05M    N/A    N/A    ▇  88% FuelPower                                         │
 ┃Enter open stock            ┃│MATINSPINN       132.80  ▲ 5.99%     93.48M    715.4K    N/A    N/A    ▇  87% Textile                                           │

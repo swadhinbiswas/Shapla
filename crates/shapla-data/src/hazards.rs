@@ -99,7 +99,7 @@ pub async fn enrich(data: &mut shapla_core::DataSet, client: &reqwest::Client) {
         data.quakes = quakes;
     }
     // On by default for local research; SHAPLA_WEATHER=0 disables it.
-    // Open-Meteo is non-commercial only — the UI labels it accordingly.
+    // Open-Meteo is non-commercial only: the UI labels it accordingly.
     let weather_opt_in = std::env::var("SHAPLA_WEATHER")
         .map(|v| v != "0")
         .unwrap_or(true);

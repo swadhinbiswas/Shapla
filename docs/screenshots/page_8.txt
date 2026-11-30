@@ -1,4 +1,4 @@
- SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 02:37 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
 ┏ News stream  RSS · headlines only ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Filings & notices  headline proxy ────────────────────────╮
 ┃21:05  13th National SME Product Fair records Tk14.19cr in sales, Tk20.43cr in orders  ▲         ┃│21:05 TBS Economy   13th National SME Product Fair recor…  │
 ┃17:40  Govt plans four types of bonds to reduce reliance on bank borrowing: Khosru  ─            ┃│17:40 TBS Economy   Govt plans four types of bonds to re…  │

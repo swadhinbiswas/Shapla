@@ -1,4 +1,4 @@
-# ADR 0007 — Bronze, silver, gold with lineage
+# ADR 0007: Bronze, silver, gold with lineage
 
 - Status: accepted
 - Context: a research result must be traceable to the exact raw bytes that

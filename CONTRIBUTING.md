@@ -22,7 +22,7 @@ Research changes must be reviewable and reproducible. Read
 
 - No synthetic market data in live surfaces. Missing values are `None` or an
   explicit "requires feed" state.
-- No hardcoded fees, tax rates or price limits in strategy code — add a dated
+- No hardcoded fees, tax rates or price limits in strategy code: add a dated
   regime to `config/regimes.yaml` with source IDs.
 - No unlicensed third-party datasets (ADR 0006).
 - No secrets in the repository; use environment variables and `.env` locally.

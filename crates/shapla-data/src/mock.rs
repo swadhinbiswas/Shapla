@@ -287,7 +287,7 @@ const CALENDAR: [(&str, &str, &str, &str); 14] = [
     (
         "2026-12-16",
         "11:00",
-        "Victory Day — market holiday",
+        "Victory Day: market holiday",
         "HOLIDAY",
     ),
 ];
@@ -758,7 +758,7 @@ fn build_health() -> Vec<SourceHealth> {
             "DSE",
             "dsebd.org",
             HealthStatus::Stale,
-            "New JSON API found, but robots.txt disallows /api — opt-in only",
+            "New JSON API found, but robots.txt disallows /api: opt-in only",
         ),
         (
             "CSE",
@@ -770,7 +770,7 @@ fn build_health() -> Vec<SourceHealth> {
             "Bangladesh Bank",
             "bb.org.bd",
             HealthStatus::Stale,
-            "FX table parser built; robots.txt unreachable — opt-in only",
+            "FX table parser built; robots.txt unreachable: opt-in only",
         ),
         (
             "BSEC",

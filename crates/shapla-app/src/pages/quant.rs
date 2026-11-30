@@ -1,4 +1,4 @@
-//! Quant Workbench — research computed from the DSE snapshot.
+//! Quant Workbench: research computed from the DSE snapshot.
 
 use ratatui::{
     layout::{Constraint, Layout, Rect},
@@ -221,7 +221,7 @@ fn render_alpha(frame: &mut Frame, area: Rect, state: &AppState) {
                     "{:>7}",
                     m.gap_pct
                         .map(|v| format!("{:+.1}", v))
-                        .unwrap_or("—".into())
+                        .unwrap_or("n/a".into())
                 ),
                 Style::default().fg(t.muted),
             ),
@@ -230,7 +230,7 @@ fn render_alpha(frame: &mut Frame, area: Rect, state: &AppState) {
                     "{:>7}",
                     m.close_position
                         .map(|v| format!("{:.0}%", v * 100.0))
-                        .unwrap_or("—".into())
+                        .unwrap_or("n/a".into())
                 ),
                 Style::default().fg(t.teal),
             ),

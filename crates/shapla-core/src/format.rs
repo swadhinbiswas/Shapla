@@ -55,7 +55,7 @@ pub fn integer(value: f64, mode: NumberMode) -> String {
 
 pub fn decimal(value: f64, places: usize, mode: NumberMode) -> String {
     if !value.is_finite() {
-        return "—".into();
+        return "n/a".into();
     }
     let negative = value < 0.0;
     let factor = 10f64.powi(places.min(12) as i32);
@@ -158,7 +158,7 @@ mod tests {
         assert_eq!(decimal(1.999, 2, NumberMode::Indian), "2.00");
         assert_eq!(decimal(-1.999, 2, NumberMode::Indian), "-2.00");
         assert_eq!(decimal(0.995, 2, NumberMode::Indian), "1.00");
-        assert_eq!(decimal(f64::NAN, 2, NumberMode::Indian), "—");
+        assert_eq!(decimal(f64::NAN, 2, NumberMode::Indian), "n/a");
     }
 
     #[test]

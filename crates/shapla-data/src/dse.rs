@@ -15,7 +15,7 @@ use crate::{empty::empty_snapshot, provider::DataProvider};
 
 pub const SNAPSHOT_URL: &str = "https://dsebd.org/api/live/snapshot";
 pub const INTRADAY_URL: &str = "https://dsebd.org/api/live/index-intraday?code=DSEX";
-/// One year of real daily index closes — the longest public range offered.
+/// One year of real daily index closes: the longest public range offered.
 pub const HISTORY_URL: &str = "https://www.dse.com.bd/api/live/index-history?code=DSEX&range=1Y";
 
 /// Public history is available only for the three exchange indices.
@@ -461,7 +461,7 @@ pub fn apply_snapshot(parsed: ParsedMarket) -> shapla_core::DataSet {
 
 impl DataProvider for DseJsonProvider {
     fn name(&self) -> &'static str {
-        "DSE live JSON (opt-in — verify permission)"
+        "DSE live JSON (opt-in: verify permission)"
     }
 
     async fn snapshot(&self) -> Result<shapla_core::DataSet> {

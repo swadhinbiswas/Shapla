@@ -73,7 +73,7 @@ fn render_curve(frame: &mut Frame, area: Rect, state: &AppState) {
         draw::braille_line(frame.buffer_mut(), chart, &s.values, t.gold, t.muted);
         frame.render_widget(
             Paragraph::new(Line::from(vec![Span::styled(
-                format!(" {} ({}) — yield curve requires BB feed", s.name, s.source),
+                format!(" {} ({}): yield curve requires BB feed", s.name, s.source),
                 Style::default().fg(t.muted),
             )])),
             inner,
@@ -233,11 +233,11 @@ fn render_fx(frame: &mut Frame, area: Rect, state: &AppState) {
         if points.len() > 1 {
             draw::braille_line(frame.buffer_mut(), inner, &points, t.gold, t.muted);
         }
-        frame.render_widget(Paragraph::new(format!("{:.2} — FX feed", usd.value)), inner);
+        frame.render_widget(Paragraph::new(format!("{:.2}: FX feed", usd.value)), inner);
     } else if state.data.news.len() > 1 {
         let values: Vec<f64> = state.data.news.iter().rev().map(|n| n.sentiment).collect();
         draw::braille_line(frame.buffer_mut(), inner, &values, t.teal, t.muted);
-        frame.render_widget(Paragraph::new("Headline tone — FX requires BB feed"), inner);
+        frame.render_widget(Paragraph::new("Headline tone: FX requires BB feed"), inner);
     } else {
         frame.render_widget(Paragraph::new("No FX or headline feed available"), inner);
     }

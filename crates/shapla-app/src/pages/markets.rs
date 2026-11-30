@@ -25,7 +25,7 @@ pub fn render(frame: &mut Frame, area: Rect, state: &AppState) {
     )];
     if state.data.indices.is_empty() {
         spans.push(Span::styled(
-            "  price feed unavailable — derived views below  ",
+            "  price feed unavailable: derived views below  ",
             Style::default().fg(t.muted),
         ));
     }

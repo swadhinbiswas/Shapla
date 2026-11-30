@@ -1,4 +1,4 @@
-//! Signal Analysis — derived from real headlines and open macro data.
+//! Signal Analysis: derived from real headlines and open macro data.
 //! Everything shown here is computed, not sourced as a finished metric.
 
 use ratatui::{

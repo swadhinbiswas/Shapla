@@ -195,7 +195,7 @@ pub fn apply_feed(data: &mut DataSet, text: &str) -> Result<()> {
                 flood_risk: 0.0,
                 temp_c: 30.0,
                 rain_pct: 0,
-                sectors: "—".into(),
+                sectors: "n/a".into(),
                 linked_tickers: vec![],
             })
             .collect();

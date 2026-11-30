@@ -30,7 +30,7 @@ cargo build --release -p shapla-etl
 
 ## Stages
 
-### Bronze — extract
+### Bronze: extract
 
 - 12 sources are declared in `crates/shapla-etl/src/main.rs` with URL, fixture
   path and extension.
@@ -43,7 +43,7 @@ cargo build --release -p shapla-etl
   sources it could obtain. Offline mode is deterministic and requires no
   network.
 
-### Silver — transform
+### Silver: transform
 
 - Parses the DSE snapshot and intraday history with the same functions as the
   live provider (`parse_snapshot`, `parse_intraday`), then applies
@@ -52,7 +52,7 @@ cargo build --release -p shapla-etl
   (7 tenors), auction calendar (8 events) and wage remittance (2 series),
   World Bank GDP/CPI (15 points each) and both RSS feeds (30 headlines).
   IMF is attempted through the existing WAF-sensitive parser and skipped with
-  a note when it cannot be parsed — never fabricated.
+  a note when it cannot be parsed: never fabricated.
 - Adds real one-year index closes from the bronze history payload.
 - Runs `shapla_data::quality::check_quotes` against the verified tiered circuit
   limits; each quote is flagged `OK` or `REVIEW`.
@@ -60,7 +60,7 @@ cargo build --release -p shapla-etl
   `curve.csv`, `calendar.csv`, `macro.csv`, `news.csv` and a typed
   `dataset.json`, plus a manifest whose `inputs` are the bronze artifacts.
 
-### Gold — load and feature engineering
+### Gold: load and feature engineering
 
 - Computes cross-sectional composite alpha scores, liquidity percentiles,
   sector relative strength, gap, range, close position and average ticket from

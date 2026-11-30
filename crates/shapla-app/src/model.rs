@@ -169,7 +169,7 @@ impl StressScenario {
         }
     }
 
-    /// Explicit, auditable scenario assumptions — not a forecast.
+    /// Explicit, auditable scenario assumptions: not a forecast.
     pub fn sector_factor(self, sector: &str) -> f64 {
         let bank = sector == "Bank" || sector == "Finance";
         match self {

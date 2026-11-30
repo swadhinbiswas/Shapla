@@ -1,10 +1,10 @@
- SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 01:48 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
+ SHAPLA  ◆ Bangladesh Intelligence Tue 1 Dec 02:37 BST   DSE CLOSED   data: REAL / OPEN DATA   open://rss+worldbank (real data)   as of Nov 26, 2026 at 2:40 PM
 ┏ Backtest engine  regimes.yaml ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓╭ Engine self-check  unit-test fixture ─────────────────────────────────────╮
-┃VERIFIED · 11 sources · 2026-11-29                                               ┃│PASS — engine matches arithmetic                                           │
+┃VERIFIED · 11 sources · 2026-11-29                                               ┃│PASS: engine matches arithmetic                                            │
 ┃Active regime         exchange-set-parameters-2026                               ┃│Buy 100 @ 100, sell 100 @ 110, long-only                                   │
 ┃AIT (both sides)      0.05%                                                      ┃│Expected net          0.8761%                                              │
 ┃All-in buy cost       0.5901%                                                    ┃│Actual net            0.8761%                                              │
-┃All-in sell cost      0.5901%                                                    ┃│Synthetic fixture — NOT market data.                                       │
+┃All-in sell cost      0.5901%                                                    ┃│Synthetic fixture: NOT market data.                                        │
 ┃Circuit (tiered)      10.00 / 8.75 / 7.50 / 6.25 / 5.00 / 3.75%                  ┃│                                                                           │
 ┃Settlement            T+2 / Z T+3                                                ┃│                                                                           │
 ┃Capital gains         15% > ৳50L                                                 ┃│                                                                           │
@@ -20,7 +20,7 @@
 │VaR 95% (daily)       0.96%                                                   ││Deflated Sharpe       26.7% probability                                       │
 │ES 95% (daily)        0.97%                                                   ││Bootstrap CI 95%      -0.18%..0.36%                                           │
 │Skew / ex.kurt        0.14 / -0.82                                            ││Test set opened once, at final evaluation.                                    │
-│Short sample — interpret cautiously. Benchmark: DSEX, no costs.               ││Real DSEX history — :report writes the full Markdown study.                   │
+│Short sample: interpret cautiously. Benchmark: DSEX, no costs.                ││Real DSEX history: :report writes the full Markdown study.                    │
 │                                                                              ││                                                                              │
 │                                                                              ││                                                                              │
 │                                                                              ││                                                                              │
@@ -29,13 +29,13 @@
 ╰──────────────────────────────────────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────╯
 ╭ Pre-registered experiments  sha256 sealed ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
 │ID  REGISTERED  STATUS  TITLE / HYPOTHESIS SEAL                                                                                                               │
-│R1  2026-11-29  INTACT  Flagship 1 — do costs survive?                                                                                                        │
-│R2  2026-11-29  INTACT  Flagship 2 — the August 2024 break                                                                                                    │
-│R3  2026-11-29  INTACT  Flagship 3 — macro transmission                                                                                                       │
+│R1  2026-11-29  INTACT  Flagship 1: do costs survive?                                                                                                         │
+│R2  2026-11-29  INTACT  Flagship 2: the August 2024 break                                                                                                     │
+│R3  2026-11-29  INTACT  Flagship 3: macro transmission                                                                                                        │
 │S1  2026-11-29  INTACT  Low-volatility long-only baseline                                                                                                     │
 │S2  2026-11-29  INTACT  Liquidity-cap filter                                                                                                                  │
 │Paper ledger: 0 dated record(s) · chain INTACT · :paper seals today's signals                                                                                 │
-│Failed experiments will be published — negative results are evidence.                                                                                         │
+│Failed experiments will be published: negative results are evidence.                                                                                          │
 │                                                                                                                                                              │
 │                                                                                                                                                              │
 │                                                                                                                                                              │

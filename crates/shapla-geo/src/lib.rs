@@ -288,7 +288,7 @@ pub fn layer_display(d: &District, layer: GeoLayer) -> String {
             if d.ports > 0 {
                 "Yes".into()
             } else {
-                "—".into()
+                "n/a".into()
             }
         }
         GeoLayer::Power => format!("{} plants", d.power_plants),

@@ -12,7 +12,7 @@ history the Dhaka Stock Exchange exposes without a licensed feed: one year of
 closes for the DSEX, DS30 and DSES indices (239 observations, 30 November 2025
 to 29 November 2026). All trading frictions are taken from dated BSEC, DSE,
 CDBL and NBR notices rather than assumed. Across the sample, DSEX returned
-11.68% gross and 10.37% net of one round trip — a 131 basis point cost drag.
+11.68% gross and 10.37% net of one round trip: a 131 basis point cost drag.
 Spearman Information Coefficients are +0.047 for 5-day reversal, +0.150 for
 21-day momentum and −0.377 for 63-day momentum; the last is large but is
 computed on overlapping windows and cannot be treated as significant. The
@@ -96,7 +96,7 @@ forward labels cannot leak into training. The final test window is opened once.
 
 ## 5. Results
 
-### 5.1 Descriptives — DSEX
+### 5.1 Descriptives: DSEX
 
 | Metric | Value |
 | --- | --- |
@@ -133,7 +133,7 @@ Deflated Sharpe gate below still fails.
 ### 5.3 Costs
 
 Gross buy-and-hold return was 11.68%; after one entry and one exit at 0.5901%
-per side, net return was 10.37% — a cost drag of **131.4 basis points**. On a
+per side, net return was 10.37%: a cost drag of **131.4 basis points**. On a
 market with 14.43% annualised volatility, costs alone consume roughly eleven
 percent of the gross return. Any high-turnover strategy must clear a much
 larger hurdle.
@@ -204,7 +204,7 @@ prior art without reusing its data. Additional community tools include
 The full map, including the academic works listed in the BD Quant blueprint,
 is in [`docs/RELATED_WORK.md`](../docs/RELATED_WORK.md). Our contribution is a
 dated, sourced rule engine with pre-registration and selection-bias correction
-shared across a terminal, a Python library and generated reports — not
+shared across a terminal, a Python library and generated reports: not
 priority of idea.
 
 Negative results and dead ends are recorded separately in
@@ -212,14 +212,14 @@ Negative results and dead ends are recorded separately in
 
 ## References
 
-1. BSEC Order 219, 17 June 2021 — tiered circuit limits. [regalert.today](https://regalert.today/document/order-on-share-price-movement-limits-for-dhaka-and-chittagong-stock-exchanges-db760ed8-86e4-499d-a7b4-5f4e615ed2c7)
-2. BSEC Order 359, 24 April 2024 — 3% lower circuit. [regalert.today](https://regalert.today/document/directive-regarding-lower-limit-circuit-breaker-1f07e4e0-1ae9-4163-8fe3-301d0986ec5f)
-3. BSEC Order 579, 1 July 2026 — exchange-set parameters. [The Business Standard](https://www.tbsnews.net/economy/stocks/bsec-restores-bourses-authority-set-circuit-breakers-trading-rules-1477436)
+1. BSEC Order 219, 17 June 2021: tiered circuit limits. [regalert.today](https://regalert.today/document/order-on-share-price-movement-limits-for-dhaka-and-chittagong-stock-exchanges-db760ed8-86e4-499d-a7b4-5f4e615ed2c7)
+2. BSEC Order 359, 24 April 2024: 3% lower circuit. [regalert.today](https://regalert.today/document/directive-regarding-lower-limit-circuit-breaker-1f07e4e0-1ae9-4163-8fe3-301d0986ec5f)
+3. BSEC Order 579, 1 July 2026: exchange-set parameters. [The Business Standard](https://www.tbsnews.net/economy/stocks/bsec-restores-bourses-authority-set-circuit-breakers-trading-rules-1477436)
 4. Income Tax Act 2023 s.137; Finance Act 2026 s.85. [Bangladesh Laws](https://bdlaws.minlaw.gov.bd/act-1429/section-51967.html)
 5. DSE Clearing & Settlement rate schedule. [PDF](http://cns.bangladeshstockmarket.com/cnsweb/App_Data/Files/C&S%20Rates.pdf)
 6. CDBL Bye Laws, Annexure A. [PDF](https://www.cdbl.bd/pdf/Bye_Laws.pdf)
-7. NBR SRO 383, 4 November 2024 — 15% capital gains tax. [The Business Standard](https://www.tbsnews.net/economy/stocks/tax-rate-capital-gains-over-tk50-lakh-now-15-irrespective-time-frame-984036)
-8. Bailey, D. H. and López de Prado, M. — The Deflated Sharpe Ratio.
+7. NBR SRO 383, 4 November 2024: 15% capital gains tax. [The Business Standard](https://www.tbsnews.net/economy/stocks/tax-rate-capital-gains-over-tk50-lakh-now-15-irrespective-time-frame-984036)
+8. Bailey, D. H. and López de Prado, M.: The Deflated Sharpe Ratio.
 9. Automated leakage tests in `crates/shapla-core/src/signals.rs` verify that
    altering skipped or future observations cannot change a past signal.
 

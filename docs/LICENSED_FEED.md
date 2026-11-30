@@ -67,5 +67,5 @@ Every section is optional; only supplied fields are applied.
 | `districts` | GEO facts panels |
 | `ds30_earnings_yield` | ERP/regime header (combined with the BB 364-day T-bill) |
 
-The adapter is a transport layer only — Shapla does not scrape or redistribute
+The adapter is a transport layer only: Shapla does not scrape or redistribute
 licensed content on its own.

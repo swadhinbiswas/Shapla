@@ -200,7 +200,7 @@ impl BbProvider {
 #[cfg(feature = "bb-live")]
 impl DataProvider for BbProvider {
     fn name(&self) -> &'static str {
-        "Bangladesh Bank FX (opt-in — terms unclear)"
+        "Bangladesh Bank FX (opt-in: terms unclear)"
     }
 
     async fn snapshot(&self) -> Result<shapla_core::DataSet> {
@@ -261,7 +261,7 @@ impl DataProvider for BbProvider {
             latency_ms: started.elapsed().as_millis().min(u64::MAX as u128) as u64,
             errors: 0,
             status: HealthStatus::Ok,
-            note: "Live FX table parsed; robots.txt unreachable — opt-in only. Other BB domains remain mocked.".into(),
+            note: "Live FX table parsed; robots.txt unreachable: opt-in only. Other BB domains remain mocked.".into(),
         });
         Ok(data)
     }

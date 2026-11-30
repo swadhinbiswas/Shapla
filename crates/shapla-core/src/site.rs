@@ -58,7 +58,7 @@ pub fn render(data: &DataSet, report_url: &str) -> String {
             format!("{:+.2}%", i.change_pct),
             sparkline(&i.history, 320.0, 60.0),
         ),
-        None => ("—".into(), "—".into(), String::new()),
+        None => ("n/a".into(), "n/a".into(), String::new()),
     };
 
     let sectors = quant::sector_analytics(&data.instruments);
@@ -129,7 +129,7 @@ pub fn render(data: &DataSet, report_url: &str) -> String {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shapla — Bangladesh market dashboard</title>
+<title>Shapla: Bangladesh market dashboard</title>
 <style>
 :root {{ color-scheme: dark; }}
 body {{ font-family: -apple-system, Segoe UI, Roboto, sans-serif; margin: 2rem auto; max-width: 1100px; padding: 0 1rem; background: #0b1020; color: #e6eaf2; }}
@@ -151,7 +151,7 @@ a {{ color: #5ec8ff; }}
 </style>
 </head>
 <body>
-<h1>Shapla — Bangladesh market intelligence <span class="badge">{verified}</span></h1>
+<h1>Shapla: Bangladesh market intelligence <span class="badge">{verified}</span></h1>
 <p class="meta">As of {as_of} · Regime {regime} · {n} instruments · {m} sectors</p>
 
 <h2>Market</h2>
@@ -184,7 +184,7 @@ a {{ color: #5ec8ff; }}
 <p>Pre-registered experiments, backtest engine, risk lab and paper-trading ledger are in the Rust terminal (<code>shapla-app</code>).</p>
 
 <div class="disclaimer">
-Research only — not investment advice. Market data may be delayed, incomplete or unofficial.
+Research only: not investment advice. Market data may be delayed, incomplete or unofficial.
 Verified rule values are in <a href="docs/REGIME_SOURCES.md">docs/REGIME_SOURCES.md</a>.
 Past performance does not guarantee future results; full capital loss is possible.
 </div>

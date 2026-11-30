@@ -140,7 +140,7 @@ impl DataProvider for CombinedProvider {
                     };
                     shapla_core::CalendarEvent {
                         date: if n.date.is_empty() {
-                            "—".into()
+                            "n/a".into()
                         } else {
                             n.date.clone()
                         },

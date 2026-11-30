@@ -106,7 +106,7 @@ pub fn render(frame: &mut Frame, area: Rect, state: &AppState) {
     }
     if state.data.health.is_empty() {
         lines.push(Line::from(Span::styled(
-            "No providers active — run without --offline",
+            "No providers active: run without --offline",
             Style::default().fg(t.muted),
         )));
     }
@@ -132,7 +132,7 @@ pub fn render(frame: &mut Frame, area: Rect, state: &AppState) {
             .map(|i| format!("{:?} {}", i.kind, i.symbol))
             .unwrap_or_default();
         format!(
-            "Quality checks: {} issues (first: {}) — discard affected data",
+            "Quality checks: {} issues (first: {}): discard affected data",
             issues.len(),
             first
         )
@@ -149,8 +149,8 @@ pub fn render(frame: &mut Frame, area: Rect, state: &AppState) {
                     state.data.rates.len(), state.data.macro_series.len(), state.data.news.len()),
                 Style::default().fg(t.teal))),
             Line::from(Span::styled(quality_line, Style::default().fg(quality_color))),
-            Line::from(Span::styled("Not in public feeds: L2 depth, EPS/NAV, dividends, official district stats — use --licensed.", Style::default().fg(t.warning))),
-            Line::from(Span::styled("Research tooling only — not investment advice.", Style::default().fg(t.gold).add_modifier(Modifier::BOLD))),
+            Line::from(Span::styled("Not in public feeds: L2 depth, EPS/NAV, dividends, official district stats: use --licensed.", Style::default().fg(t.warning))),
+            Line::from(Span::styled("Research tooling only: not investment advice.", Style::default().fg(t.gold).add_modifier(Modifier::BOLD))),
         ]),
         note.inner(rows[1]),
     );

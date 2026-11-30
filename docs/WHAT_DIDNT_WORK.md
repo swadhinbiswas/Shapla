@@ -6,27 +6,27 @@ removed from the history.
 
 ## Research results
 
-### 5-day reversal — no signal
+### 5-day reversal: no signal
 
 Spearman IC **+0.0472**, purged 95% CI **−0.280 to +0.123** on 228 overlapping
 pairs. The interval spans zero: on one year of DSEX data the short-term
 reversal hypothesis is indistinguishable from noise. The strategy is retained
 as a pre-registered experiment, not promoted.
 
-### 63-day momentum — large IC, still rejected
+### 63-day momentum: large IC, still rejected
 
 IC **−0.3766**, purged CI **−0.525 to −0.418**. This looks like strong
 long-horizon mean reversion, but the Deflated Sharpe probability is **36.55%**,
 below the 95% gate, and the sample is one year of index closes with no
 cross-sectional stock data. We do not claim a tradeable effect from it.
 
-### Deflated Sharpe gate — failed
+### Deflated Sharpe gate: failed
 
 The pre-registered 95% gate is not met. This is the central negative result of
 Working Paper No. 1. Adding more parameter searches would raise `N` and make
 the gate harder, not easier.
 
-### August 2024 regime break — unanswerable
+### August 2024 regime break: unanswerable
 
 The public index-history endpoint accepts only `1M`, `3M` and `1Y`; `2Y`, `5Y`
 and `ALL` return `invalid range`, and extra `from`/`to`/`page`/`offset`
@@ -34,7 +34,7 @@ parameters are ignored. No pre-2024 sample exists in any feed we can reach
 without a licence. We did **not** proxy it with older literature or fabricated
 values.
 
-### Macro transmission — not yet testable
+### Macro transmission: not yet testable
 
 BB remittance and CPI are monthly, daily prices are ~240 sessions per year, and
 publication dates must be respected to avoid look-ahead bias. One year of index
@@ -47,7 +47,7 @@ is pending longer data.
 
 The live DSE provider previously injected generated candles for one ticker, and
 stock navigation regenerated them. This made a chart look real when it was not.
-Removed in ADR 0004 — history panels now say "requires feed". This reduced the
+Removed in ADR 0004: history panels now say "requires feed". This reduced the
 visual completeness of the Stock page and was the right trade.
 
 ### Placeholder rule values
@@ -95,4 +95,4 @@ can be open; other people's data cannot be assumed reusable.
 
 If an experiment fails, add a row here with the hypothesis, the numbers and
 the reason. Do not delete the experiment directory or silently change the
-registered hypothesis — the SHA-256 seal exists to make that visible.
+registered hypothesis: the SHA-256 seal exists to make that visible.
